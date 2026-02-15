@@ -1,0 +1,1001 @@
+sale_id,date,customer_id,customer_name,city,product,category,quantity,unit_price,discount,payment_method,shipping_cost,rating,total
+1,2024-08-02,174,Customer_88,Bilbao,Watch,Accessories,3,81,0.2,PayPal,23.0,2.0,217.4
+2,2024-07-10,287,,Madrid,Hoodie,Clothing,2,353,0.15,PayPal,8.0,2.0,608.1
+3,2024-02-28,269,Customer_188,Malaga,Vacuum Cleaner,Home,5,757,0.0,Cash,19.0,3.0,3804.0
+4,2024-11-02,234,Customer_21,Madrid,Gaming Headset,Gaming,3,885,0.15,Bank Transfer,27.0,3.0,2283.75
+5,2024-12-11,152,Customer_130,Seville,Desk,Home,1,325,0.05,PayPal,28.0,1.0,336.75
+6,2024-02-19,203,Customer_132,Barcelona,Glasses,Accessories,4,518,0.1,Cash,,1.0,
+7,2024-02-13,261,Customer_190,Seville,Controller,Gaming,2,781,0.2,Cash,20.0,2.0,1269.6000000000001
+8,2024-12-03,210,Customer_53,Barcelona,Gaming Headset,Gaming,4,711,0.2,Card,18.0,5.0,2293.2000000000003
+9,2024-03-05,188,Customer_71,Madrid,Belt,Accessories,4,502,0.0,PayPal,17.0,5.0,2025.0
+10,2024-10-15,222,Customer_5,Barcelona,Headphones,Electronics,3,508,0.0,Bank Transfer,10.0,3.0,1534.0
+11,2024-02-02,147,Customer_151,Zaragoza,Sofa,Home,4,144,0.0,PayPal,10.0,4.0,586.0
+12,2024-08-14,200,Customer_175,Zaragoza,Calculator,Education,4,881,0.1,Bank Transfer,5.0,1.0,3176.6
+13,2024-02-11,223,Customer_179,Malaga,Monitor,Electronics,2,512,0.1,PayPal,11.0,2.0,932.6
+14,2024-05-22,270,Customer_29,Seville,Headphones,Electronics,5,105,,Card,7.0,5.0,
+15,2024-05-13,127,Customer_28,Seville,Pants,Clothing,4,587,0.05,PayPal,15.0,1.0,2245.6
+16,2024-08-18,289,Customer_129,Madrid,Backpack,Accessories,3,649,0.05,Bank Transfer,25.0,4.0,1874.6499999999999
+17,2024-05-16,161,Customer_165,Madrid,Gaming Chair,Gaming,4,982,0.0,Bank Transfer,5.0,,3933.0
+18,2024-11-13,285,Customer_52,Seville,Desk,Home,3,383,0.0,Cash,22.0,1.0,1171.0
+19,2024-07-05,212,Customer_2,Barcelona,Coffee Maker,Home,1,622,0.0,PayPal,26.0,1.0,648.0
+20,2024-05-05,229,Customer_53,Seville,Gaming Headset,Gaming,5,745,0.0,Cash,3.0,3.0,3728.0
+21,2024-09-11,137,Customer_24,Bilbao,Mechanical Keyboard,Gaming,4,448,0.1,PayPal,26.0,3.0,1638.8
+22,2024-07-05,169,Customer_93,Valencia,Vacuum Cleaner,Home,3,520,0.0,,11.0,4.0,1571.0
+23,2024-05-27,195,,Seville,Glasses,Accessories,4,412,0.05,Card,5.0,3.0,1570.6
+24,2024-05-30,258,Customer_42,Valencia,Camera,Electronics,2,881,0.0,Bank Transfer,13.0,4.0,1775.0
+25,2024-01-02,228,Customer_48,Zaragoza,Belt,Accessories,2,633,,PayPal,22.0,4.0,
+26,2024-10-30,230,Customer_148,Zaragoza,Book,Education,3,18,0.0,PayPal,5.0,3.0,59.0
+27,2024-04-13,183,Customer_112,Zaragoza,Camera,Electronics,4,596,0.0,Card,10.0,4.0,2394.0
+28,2024-07-26,288,Customer_169,Seville,Jacket,Clothing,5,923,0.05,,,3.0,
+29,2024-05-07,132,Customer_176,Seville,Watch,Accessories,5,825,0.15,Bank Transfer,26.0,3.0,3532.25
+30,2024-10-03,129,Customer_97,Seville,Hoodie,Clothing,3,447,0.1,Bank Transfer,29.0,2.0,1235.9
+31,2024-07-10,148,Customer_17,Seville,Monitor,Electronics,4,838,0.1,PayPal,6.0,3.0,3022.8
+32,2024-10-06,192,Customer_46,Bilbao,Gaming Chair,Gaming,5,527,0.1,Bank Transfer,11.0,5.0,2382.5
+33,2024-09-12,166,Customer_128,Barcelona,Sneakers,Clothing,1,125,0.2,,23.0,1.0,123.0
+34,2024-05-06,254,Customer_130,Barcelona,Vacuum Cleaner,Home,2,332,0.05,Card,17.0,2.0,647.8
+35,2024-12-20,149,Customer_153,Bilbao,Laptop,Electronics,3,255,0.2,PayPal,12.0,2.0,624.0
+36,2024-05-22,191,Customer_98,,Sofa,Home,4,694,0.15,PayPal,3.0,4.0,2362.6
+37,2024-02-27,185,Customer_49,Seville,Gaming Headset,Gaming,1,707,0.2,Cash,24.0,2.0,589.6
+38,2024-02-29,207,Customer_5,Malaga,Gaming Headset,Gaming,3,453,0.2,PayPal,3.0,5.0,1090.2
+39,2024-05-23,112,Customer_114,Seville,Gaming Chair,Gaming,4,359,,Cash,25.0,4.0,
+40,2024-08-16,216,Customer_62,Malaga,Gaming Headset,Gaming,1,129,0.1,Bank Transfer,28.0,2.0,144.10000000000002
+41,2024-08-26,133,Customer_96,Zaragoza,Headphones,Electronics,5,650,0.05,Cash,28.0,1.0,3115.5
+42,2024-07-10,290,Customer_69,Zaragoza,Camera,Electronics,5,894,0.0,Card,18.0,5.0,4488.0
+43,2024-10-11,168,,Madrid,Sneakers,Clothing,2,665,0.1,Cash,7.0,1.0,1204.0
+44,2024-12-06,138,Customer_100,Madrid,Controller,Gaming,4,462,0.15,Cash,18.0,2.0,1588.8
+45,2024-06-28,237,Customer_147,Barcelona,Gaming Chair,Gaming,2,531,0.2,PayPal,6.0,2.0,855.6
+46,2024-06-08,183,Customer_152,Seville,Camera,Electronics,5,525,0.05,Cash,19.0,4.0,2512.75
+47,2024-04-10,111,Customer_67,Madrid,Sneakers,Clothing,1,938,0.2,Card,21.0,3.0,771.4000000000001
+48,2024-09-09,134,Customer_81,Barcelona,Coffee Maker,Home,4,294,0.2,PayPal,14.0,2.0,954.8000000000001
+49,2024-07-14,157,Customer_114,Bilbao,Notebook,Education,2,611,0.05,Bank Transfer,21.0,1.0,1181.8999999999999
+50,2024-12-22,251,Customer_192,Valencia,Pen,Education,4,738,0.2,Card,27.0,4.0,2388.6
+51,2024-07-01,112,Customer_23,Madrid,Sneakers,Clothing,2,105,0.2,Bank Transfer,14.0,1.0,182.0
+52,2024-12-07,240,Customer_187,Valencia,Keyboard,Electronics,1,890,0.15,Card,18.0,1.0,774.5
+53,2024-10-10,227,Customer_52,Valencia,Belt,Accessories,5,242,0.1,Cash,14.0,1.0,1103.0
+54,2024-02-22,250,Customer_144,Madrid,Book,Education,3,405,0.0,Bank Transfer,22.0,3.0,1237.0
+55,2024-08-02,174,Customer_146,Malaga,Book,Education,2,195,0.05,PayPal,7.0,3.0,377.5
+56,2024-06-16,269,Customer_137,Barcelona,Smartphone,Electronics,2,501,0.0,Bank Transfer,8.0,5.0,1010.0
+57,2024-05-15,208,Customer_65,Zaragoza,Lamp,Home,5,38,0.2,PayPal,,3.0,
+58,2024-10-01,288,Customer_108,Zaragoza,Mouse,Electronics,1,310,0.15,Bank Transfer,6.0,4.0,269.5
+59,2024-08-29,225,Customer_58,Seville,T-Shirt,Clothing,2,540,0.1,PayPal,15.0,5.0,987.0
+60,2024-12-13,289,Customer_191,Seville,Calculator,Education,1,944,0.0,Card,5.0,5.0,949.0
+61,2024-02-13,272,Customer_160,Bilbao,Camera,Electronics,1,943,0.2,Card,8.0,2.0,762.4000000000001
+62,2024-08-14,246,Customer_20,Madrid,Pen,Education,5,212,0.15,Cash,7.0,4.0,908.0
+63,2024-01-12,173,Customer_16,Zaragoza,Laptop,Electronics,1,382,0.1,PayPal,18.0,1.0,361.8
+64,2024-11-11,277,Customer_28,Seville,Watch,Accessories,2,357,0.15,Card,28.0,,634.9
+65,2024-07-30,256,Customer_141,Zaragoza,Headphones,Electronics,3,511,0.0,Bank Transfer,11.0,1.0,1544.0
+66,2024-01-10,155,Customer_30,Barcelona,Notebook,Education,2,892,0.2,Bank Transfer,17.0,1.0,1444.2
+67,2024-09-23,184,Customer_26,Malaga,Book,Education,1,383,0.0,Card,20.0,,403.0
+68,2024-04-14,198,Customer_129,Bilbao,Gaming Headset,Gaming,3,698,0.2,PayPal,3.0,2.0,1678.2
+69,2024-01-23,152,Customer_165,Barcelona,Mechanical Keyboard,Gaming,1,718,0.2,Cash,8.0,3.0,582.4
+70,2024-02-20,272,Customer_4,Zaragoza,Jacket,Clothing,5,87,0.0,Card,16.0,,451.0
+71,2024-04-27,102,Customer_123,Barcelona,Camera,Electronics,2,357,0.05,PayPal,28.0,2.0,706.3
+72,2024-04-21,146,Customer_151,Malaga,Keyboard,Electronics,4,398,,Card,27.0,1.0,
+73,2024-08-13,137,Customer_50,,Notebook,Education,2,84,0.1,Cash,9.0,4.0,160.20000000000002
+74,2024-06-14,178,Customer_30,Malaga,Gaming Headset,Gaming,3,444,0.05,Cash,22.0,1.0,1287.3999999999999
+75,2024-11-25,116,Customer_84,Bilbao,Jacket,Clothing,5,806,0.15,Cash,12.0,1.0,3437.5
+76,2024-04-20,250,Customer_183,Malaga,Gaming Chair,Gaming,2,214,0.1,Bank Transfer,13.0,3.0,398.2
+77,2024-07-13,195,Customer_195,Valencia,Mechanical Keyboard,Gaming,4,369,0.15,Card,26.0,1.0,1280.6
+78,2024-04-01,269,,Zaragoza,Chair,Home,2,60,0.1,Card,23.0,5.0,131.0
+79,2024-03-18,144,Customer_155,Madrid,Gaming Chair,Gaming,5,242,0.15,Cash,28.0,2.0,1056.5
+80,2024-12-02,125,Customer_36,Madrid,Mouse,Electronics,1,223,0.1,PayPal,18.0,5.0,218.70000000000002
+81,2024-12-30,253,Customer_14,Valencia,Tablet,Electronics,5,701,0.05,PayPal,25.0,2.0,3354.75
+82,2024-10-20,214,Customer_15,Madrid,Pants,Clothing,3,760,0.15,Bank Transfer,15.0,2.0,1953.0
+83,2024-05-05,143,Customer_25,Madrid,Pen,Education,2,48,0.0,Card,19.0,2.0,115.0
+84,2024-05-25,210,Customer_111,Zaragoza,Watch,Accessories,4,403,0.1,Cash,11.0,5.0,1461.8
+85,2024-10-08,163,Customer_187,Valencia,Headphones,Electronics,3,563,0.0,Card,7.0,4.0,1696.0
+86,2024-07-16,169,Customer_112,Seville,Gaming Chair,Gaming,1,298,0.2,Cash,24.0,5.0,262.4
+87,2024-08-07,174,Customer_4,Malaga,Jacket,Clothing,3,252,0.2,Cash,6.0,2.0,610.8000000000001
+88,2024-01-26,278,Customer_173,Seville,Gaming Chair,Gaming,3,583,0.0,Card,4.0,,1753.0
+89,2024-04-22,239,Customer_47,Madrid,Controller,Gaming,4,796,0.15,Cash,3.0,4.0,2709.4
+90,2024-09-15,260,Customer_134,Barcelona,Mechanical Keyboard,Gaming,5,903,0.1,PayPal,6.0,5.0,4069.5
+91,2024-03-24,164,Customer_63,,Chair,Home,2,181,,Card,15.0,2.0,
+92,2024-11-13,287,Customer_178,Zaragoza,Laptop,Electronics,3,920,0.1,Card,19.0,5.0,2503.0
+93,2024-10-22,163,Customer_150,Seville,Jacket,Clothing,2,597,0.1,PayPal,5.0,1.0,1079.6000000000001
+94,2024-10-12,134,Customer_165,Bilbao,Pen,Education,3,882,0.2,Bank Transfer,16.0,4.0,2132.8
+95,2024-10-22,171,Customer_39,Zaragoza,T-Shirt,Clothing,4,610,0.2,PayPal,12.0,1.0,1964.0
+96,2024-08-12,293,Customer_53,Valencia,Hoodie,Clothing,1,32,0.0,Bank Transfer,27.0,1.0,59.0
+97,2024-10-15,254,Customer_164,Bilbao,Pants,Clothing,3,977,0.05,,22.0,5.0,2806.45
+98,2024-01-10,104,Customer_123,Barcelona,Laptop,Electronics,5,420,,Card,6.0,2.0,
+99,2024-07-02,114,Customer_157,Bilbao,Controller,Gaming,5,168,0.15,Card,15.0,4.0,729.0
+100,2024-10-18,125,Customer_43,Valencia,Belt,Accessories,5,139,0.1,Card,21.0,3.0,646.5
+101,2024-08-05,240,Customer_104,Zaragoza,Glasses,Accessories,2,881,0.05,Cash,,3.0,
+102,2024-11-19,232,Customer_120,Bilbao,Laptop,Electronics,4,692,0.15,PayPal,14.0,4.0,2366.7999999999997
+103,2024-01-29,139,Customer_41,Zaragoza,Sofa,Home,4,808,0.05,Bank Transfer,11.0,3.0,3081.3999999999996
+104,2024-06-30,156,,Malaga,Keyboard,Electronics,5,414,0.05,Cash,16.0,4.0,1982.5
+105,2024-11-08,216,Customer_154,Madrid,Hoodie,Clothing,1,318,0.0,Bank Transfer,12.0,4.0,330.0
+106,2024-12-12,116,Customer_128,Valencia,Watch,Accessories,2,84,0.05,Bank Transfer,9.0,2.0,168.6
+107,2024-07-16,187,Customer_161,Madrid,Glasses,Accessories,3,191,0.0,Card,9.0,4.0,582.0
+108,2024-03-24,204,Customer_177,Seville,T-Shirt,Clothing,4,891,0.2,Cash,19.0,1.0,2870.2000000000003
+109,2024-08-11,240,Customer_179,Valencia,Mechanical Keyboard,Gaming,5,369,0.0,PayPal,9.0,1.0,1854.0
+110,2024-01-18,100,Customer_78,Valencia,Hoodie,Clothing,1,438,0.2,Bank Transfer,18.0,3.0,368.40000000000003
+111,2024-11-14,231,Customer_129,Bilbao,Lamp,Home,4,122,0.05,Bank Transfer,8.0,3.0,471.59999999999997
+112,2024-10-14,277,Customer_135,Bilbao,T-Shirt,Clothing,2,988,0.05,PayPal,3.0,4.0,1880.1999999999998
+113,2024-08-26,166,Customer_51,Madrid,Laptop,Electronics,3,993,0.1,PayPal,10.0,1.0,2691.1
+114,2024-06-30,241,Customer_55,Barcelona,Coffee Maker,Home,3,921,0.15,Bank Transfer,22.0,5.0,2370.5499999999997
+115,2024-10-11,287,Customer_82,Barcelona,Sofa,Home,5,156,0.2,Card,,4.0,
+116,2024-01-20,104,Customer_37,Zaragoza,Pen,Education,3,755,0.05,PayPal,5.0,4.0,2156.75
+117,2024-12-07,207,Customer_24,Madrid,Gaming Chair,Gaming,2,62,0.15,Cash,5.0,4.0,110.39999999999999
+118,2024-07-27,113,,Barcelona,Mechanical Keyboard,Gaming,3,736,0.0,Card,20.0,3.0,2228.0
+119,2024-06-02,285,Customer_29,Bilbao,Mouse,Electronics,1,767,0.1,Cash,16.0,,706.3000000000001
+120,2024-02-10,265,Customer_34,Madrid,Calculator,Education,2,137,0.2,Card,12.0,4.0,231.20000000000002
+121,2024-01-27,156,Customer_31,Zaragoza,Keyboard,Electronics,2,597,0.2,Bank Transfer,12.0,5.0,967.2
+122,2024-07-08,221,Customer_46,Barcelona,Desk,Home,5,830,0.05,PayPal,15.0,1.0,3957.5
+123,2024-10-08,128,Customer_149,Valencia,Gaming Headset,Gaming,1,828,0.2,,6.0,3.0,668.4000000000001
+124,2024-02-24,210,Customer_152,Zaragoza,Sneakers,Clothing,1,196,0.1,Cash,,2.0,
+125,2024-08-14,180,Customer_190,Valencia,Pen,Education,1,771,0.15,,17.0,4.0,672.35
+126,2024-07-19,139,Customer_17,Madrid,T-Shirt,Clothing,1,163,0.05,Card,23.0,1.0,177.85
+127,2024-08-16,207,Customer_172,,Calculator,Education,2,34,0.1,Cash,5.0,2.0,66.2
+128,2024-10-31,288,Customer_17,Barcelona,Controller,Gaming,4,284,0.2,Card,14.0,3.0,922.8000000000001
+129,2024-03-21,217,Customer_198,Madrid,Mouse,Electronics,4,327,0.1,Cash,10.0,,1187.2
+130,2024-02-16,131,Customer_10,Malaga,Headphones,Electronics,3,931,0.0,Card,15.0,2.0,2808.0
+131,2024-06-24,171,Customer_59,Malaga,Chair,Home,2,400,0.2,Card,9.0,1.0,649.0
+132,2024-04-12,116,Customer_14,Malaga,Vacuum Cleaner,Home,4,944,0.1,PayPal,20.0,3.0,3418.4
+133,2024-06-19,267,Customer_183,Malaga,Sneakers,Clothing,4,822,,PayPal,5.0,5.0,
+134,2024-06-09,115,Customer_170,Seville,Headphones,Electronics,5,991,0.0,Cash,15.0,2.0,4970.0
+135,2024-05-20,117,Customer_160,Valencia,Coffee Maker,Home,2,555,0.1,Bank Transfer,25.0,5.0,1024.0
+136,2024-07-03,115,Customer_184,Seville,Mechanical Keyboard,Gaming,5,967,0.0,Bank Transfer,23.0,4.0,4858.0
+137,2024-06-25,102,Customer_173,Zaragoza,Smartphone,Electronics,1,368,0.15,PayPal,7.0,1.0,319.8
+138,2024-03-13,242,Customer_49,Madrid,Controller,Gaming,4,155,0.2,PayPal,27.0,1.0,523.0
+139,2024-07-16,138,Customer_184,Malaga,Belt,Accessories,3,814,0.2,Cash,7.0,3.0,1960.6000000000001
+140,2024-03-12,247,Customer_93,Malaga,Hoodie,Clothing,2,162,0.15,Cash,6.0,3.0,281.4
+141,2024-11-08,268,Customer_3,Zaragoza,Calculator,Education,5,375,0.05,Card,13.0,2.0,1794.25
+142,2024-08-28,160,Customer_123,Barcelona,Notebook,Education,1,530,0.1,Bank Transfer,22.0,2.0,499.0
+143,2024-04-29,224,Customer_89,Madrid,Lamp,Home,1,225,0.1,PayPal,5.0,,207.5
+144,2024-05-02,128,Customer_137,Valencia,Gaming Chair,Gaming,2,276,0.0,Card,26.0,3.0,578.0
+145,2024-08-13,223,Customer_38,Valencia,Desk,Home,2,530,0.0,Card,7.0,3.0,1067.0
+146,2024-03-21,213,Customer_40,Bilbao,Lamp,Home,5,325,0.2,PayPal,7.0,5.0,1307.0
+147,2024-02-09,190,Customer_33,Zaragoza,Gaming Chair,Gaming,3,707,0.1,,26.0,2.0,1934.9
+148,2024-09-25,206,Customer_45,Madrid,Sneakers,Clothing,1,580,0.1,Card,18.0,1.0,540.0
+149,2024-08-22,144,Customer_58,Madrid,Desk,Home,3,431,0.15,Bank Transfer,9.0,5.0,1108.05
+150,2024-07-24,176,Customer_12,Malaga,Lamp,Home,3,446,0.05,Cash,6.0,,1277.1
+151,2024-07-06,291,Customer_88,Bilbao,Notebook,Education,3,122,0.0,Bank Transfer,19.0,2.0,385.0
+152,2024-10-04,295,Customer_148,,Gaming Headset,Gaming,2,242,0.05,Cash,17.0,5.0,476.79999999999995
+153,2024-01-22,219,Customer_50,Zaragoza,Glasses,Accessories,1,533,0.0,PayPal,12.0,1.0,545.0
+154,2024-01-07,128,Customer_139,Madrid,Pen,Education,4,772,0.1,Cash,22.0,5.0,2801.2000000000003
+155,2024-10-11,103,Customer_99,Bilbao,Pants,Clothing,2,992,0.05,Card,4.0,2.0,1888.8
+156,2024-01-22,126,Customer_195,Madrid,Book,Education,3,893,0.05,Cash,17.0,4.0,2562.0499999999997
+157,2024-03-24,105,Customer_147,Madrid,Belt,Accessories,4,998,0.2,Card,17.0,5.0,3210.6000000000004
+158,2024-06-11,163,Customer_25,Seville,Pants,Clothing,1,579,0.15,Cash,8.0,2.0,500.15
+159,2024-05-24,192,Customer_53,Malaga,Belt,Accessories,3,593,0.15,Bank Transfer,16.0,1.0,1528.1499999999999
+160,2024-01-24,159,Customer_122,Valencia,Controller,Gaming,4,208,0.1,PayPal,14.0,5.0,762.8000000000001
+161,2024-08-15,108,Customer_166,Madrid,Gaming Headset,Gaming,1,743,0.0,PayPal,14.0,4.0,757.0
+162,2024-03-04,171,Customer_21,Barcelona,Controller,Gaming,5,126,0.05,Cash,26.0,3.0,624.5
+163,2024-04-11,268,Customer_136,Valencia,Vacuum Cleaner,Home,3,310,0.0,Cash,3.0,4.0,933.0
+164,2024-05-27,260,Customer_168,Barcelona,Jacket,Clothing,1,597,0.0,PayPal,16.0,4.0,613.0
+165,2024-03-17,215,Customer_154,Zaragoza,Smartphone,Electronics,1,810,0.0,Bank Transfer,15.0,1.0,825.0
+166,2024-04-15,218,Customer_172,Madrid,Vacuum Cleaner,Home,2,695,0.05,PayPal,20.0,2.0,1340.5
+167,2024-12-24,259,Customer_41,Barcelona,Hoodie,Clothing,3,644,0.0,PayPal,8.0,1.0,1940.0
+168,2024-03-24,231,Customer_134,Barcelona,Desk,Home,4,327,0.1,Cash,9.0,3.0,1186.2
+169,2024-01-12,186,Customer_12,Bilbao,Coffee Maker,Home,1,709,0.05,Card,16.0,3.0,689.55
+170,2024-04-28,152,Customer_183,Valencia,Calculator,Education,2,156,0.15,PayPal,15.0,,280.2
+171,2024-02-28,230,Customer_156,Barcelona,Vacuum Cleaner,Home,2,732,0.2,Bank Transfer,26.0,1.0,1197.2
+172,2024-10-31,193,Customer_159,Barcelona,Hoodie,Clothing,5,959,0.0,Card,9.0,4.0,4804.0
+173,2024-05-31,149,Customer_177,Valencia,Watch,Accessories,4,741,0.15,PayPal,22.0,4.0,2541.4
+174,2024-11-30,261,Customer_164,Zaragoza,Headphones,Electronics,2,126,0.05,Bank Transfer,6.0,2.0,245.39999999999998
+175,2024-08-24,117,Customer_40,Bilbao,Coffee Maker,Home,3,195,0.2,Bank Transfer,14.0,3.0,482.0
+176,2024-01-14,177,Customer_2,Malaga,Tablet,Electronics,2,529,0.15,Card,18.0,,917.3
+177,2024-03-24,229,,Madrid,Notebook,Education,5,562,0.15,,17.0,1.0,2405.5
+178,2024-06-12,144,Customer_151,Malaga,Laptop,Electronics,4,75,0.1,Bank Transfer,7.0,,277.0
+179,2024-12-15,204,Customer_1,Bilbao,T-Shirt,Clothing,3,639,0.05,PayPal,12.0,4.0,1833.1499999999999
+180,2024-06-23,264,Customer_49,Madrid,Sneakers,Clothing,1,322,0.15,PayPal,27.0,3.0,300.7
+181,2024-11-29,229,Customer_37,Seville,Belt,Accessories,4,376,0.15,Cash,29.0,5.0,1307.3999999999999
+182,2024-11-20,260,Customer_179,,Book,Education,3,207,0.2,PayPal,23.0,,519.8
+183,2024-08-04,149,Customer_29,Madrid,Desk,Home,5,251,0.1,Bank Transfer,13.0,2.0,1142.5
+184,2024-11-03,179,Customer_178,Barcelona,T-Shirt,Clothing,4,303,0.15,PayPal,25.0,5.0,1055.2
+185,2024-03-26,274,Customer_34,Madrid,Chair,Home,1,785,0.2,Bank Transfer,8.0,5.0,636.0
+186,2024-01-26,235,Customer_47,Madrid,Coffee Maker,Home,2,423,0.05,PayPal,20.0,1.0,823.6999999999999
+187,2024-10-30,168,Customer_105,Barcelona,Jacket,Clothing,4,810,0.0,Cash,21.0,5.0,3261.0
+188,2024-03-29,275,Customer_13,Madrid,Backpack,Accessories,2,713,0.0,Card,3.0,1.0,1429.0
+189,2024-04-11,231,Customer_102,Valencia,Calculator,Education,1,980,0.15,Cash,4.0,5.0,837.0
+190,2024-05-08,187,Customer_54,Malaga,Lamp,Home,5,288,0.1,,15.0,3.0,1311.0
+191,2024-11-11,192,Customer_161,Madrid,Calculator,Education,1,85,0.05,PayPal,9.0,5.0,89.75
+192,2024-04-19,173,Customer_194,Zaragoza,Tablet,Electronics,4,111,0.05,,13.0,3.0,434.79999999999995
+193,2024-04-26,253,,Seville,Hoodie,Clothing,2,337,0.05,Card,8.0,4.0,648.3
+194,2024-12-29,222,Customer_171,Bilbao,Chair,Home,4,749,0.1,Card,18.0,2.0,2714.4
+195,2024-02-20,114,Customer_68,Bilbao,Hoodie,Clothing,4,408,0.0,Card,6.0,3.0,1638.0
+196,2024-02-21,126,Customer_157,Malaga,Gaming Headset,Gaming,2,343,0.2,PayPal,6.0,5.0,554.8000000000001
+197,2024-03-17,231,Customer_90,Madrid,T-Shirt,Clothing,4,679,0.05,Cash,4.0,1.0,2584.2
+198,2024-10-24,283,Customer_36,Seville,Sneakers,Clothing,2,48,0.2,,9.0,1.0,85.80000000000001
+199,2024-05-20,218,Customer_150,Zaragoza,Gaming Headset,Gaming,1,181,0.2,Card,12.0,3.0,156.8
+200,2024-04-30,224,Customer_170,Madrid,Mechanical Keyboard,Gaming,1,35,0.0,,17.0,2.0,52.0
+201,2024-06-15,188,Customer_146,Valencia,Hoodie,Clothing,4,59,0.1,PayPal,6.0,4.0,218.4
+202,2024-08-13,260,Customer_119,Bilbao,Sofa,Home,2,590,0.0,Card,5.0,4.0,1185.0
+203,2024-05-17,177,Customer_77,Bilbao,Mechanical Keyboard,Gaming,5,664,0.1,Card,9.0,3.0,2997.0
+204,2024-05-25,166,Customer_42,Zaragoza,Gaming Chair,Gaming,2,329,0.1,Card,9.0,,601.2
+205,2024-03-08,201,Customer_42,Malaga,Laptop,Electronics,3,289,,Card,16.0,3.0,
+206,2024-05-15,196,Customer_123,Zaragoza,Mechanical Keyboard,Gaming,5,362,0.15,Card,5.0,1.0,1543.5
+207,2024-01-27,259,Customer_149,Zaragoza,Watch,Accessories,1,837,0.05,PayPal,7.0,,802.15
+208,2024-08-02,271,Customer_2,Zaragoza,Coffee Maker,Home,4,390,0.05,,5.0,2.0,1487.0
+209,2024-11-28,130,Customer_47,Madrid,T-Shirt,Clothing,4,273,0.15,Bank Transfer,28.0,,956.1999999999999
+210,2024-05-15,102,Customer_144,Zaragoza,Vacuum Cleaner,Home,1,64,0.15,Card,19.0,4.0,73.4
+211,2024-10-12,248,Customer_84,Zaragoza,Glasses,Accessories,5,989,0.15,,3.0,,4206.25
+212,2024-08-13,241,Customer_36,Madrid,Sofa,Home,5,793,0.15,Bank Transfer,8.0,,3378.25
+213,2024-09-05,292,Customer_75,Valencia,Chair,Home,2,370,0.2,PayPal,4.0,3.0,596.0
+214,2024-05-22,185,Customer_60,Bilbao,Gaming Headset,Gaming,2,205,0.05,PayPal,25.0,3.0,414.5
+215,2024-06-06,257,Customer_134,Valencia,Desk,Home,1,51,0.05,PayPal,15.0,3.0,63.449999999999996
+216,2024-12-12,229,Customer_163,Barcelona,Backpack,Accessories,1,408,0.2,Cash,5.0,2.0,331.40000000000003
+217,2024-11-05,132,Customer_164,Malaga,Backpack,Accessories,2,546,0.05,,27.0,5.0,1064.3999999999999
+218,2024-01-25,240,Customer_117,Barcelona,Keyboard,Electronics,5,445,0.1,PayPal,5.0,,2007.5
+219,2024-01-12,131,Customer_128,Seville,Notebook,Education,4,546,0.15,Card,15.0,4.0,1871.3999999999999
+220,2024-02-12,229,Customer_60,Malaga,Mechanical Keyboard,Gaming,2,998,0.15,Bank Transfer,8.0,5.0,1704.6
+221,2024-09-23,277,Customer_159,Malaga,Hoodie,Clothing,3,939,0.05,Card,27.0,,2703.15
+222,2024-09-19,179,Customer_144,Seville,Jacket,Clothing,3,158,0.0,Card,16.0,3.0,490.0
+223,2024-11-03,263,Customer_124,Zaragoza,Belt,Accessories,1,110,0.15,Bank Transfer,22.0,,115.5
+224,2024-04-01,113,Customer_199,Bilbao,Chair,Home,4,712,0.2,Card,5.0,3.0,2283.4
+225,2024-05-17,157,Customer_120,Malaga,Gaming Chair,Gaming,2,583,0.1,Card,23.0,5.0,1072.4
+226,2024-06-29,181,Customer_173,Seville,Monitor,Electronics,5,995,0.05,Card,15.0,5.0,4741.25
+227,2024-10-08,295,Customer_34,Seville,Jacket,Clothing,4,404,0.2,PayPal,22.0,5.0,1314.8000000000002
+228,2024-02-11,120,Customer_42,Bilbao,Backpack,Accessories,3,754,0.2,Card,22.0,5.0,1831.6000000000001
+229,2024-05-09,159,Customer_48,Bilbao,Camera,Electronics,1,129,0.0,Card,11.0,1.0,140.0
+230,2024-09-20,286,Customer_200,Madrid,Lamp,Home,2,965,0.2,Bank Transfer,13.0,2.0,1557.0
+231,2024-03-27,200,Customer_8,Bilbao,Headphones,Electronics,5,476,0.2,,14.0,1.0,1918.0
+232,2024-05-31,116,Customer_133,Seville,Mouse,Electronics,3,394,0.2,Card,21.0,3.0,966.6
+233,2024-01-28,150,Customer_186,Bilbao,Vacuum Cleaner,Home,4,660,0.15,Card,17.0,3.0,2261.0
+234,2024-11-24,293,Customer_178,Valencia,Controller,Gaming,2,559,0.15,Card,19.0,1.0,969.3
+235,2024-04-28,289,Customer_114,Barcelona,Backpack,Accessories,4,599,0.0,Card,11.0,1.0,2407.0
+236,2024-06-29,259,Customer_95,Seville,Belt,Accessories,3,497,0.05,Cash,24.0,5.0,1440.45
+237,2024-06-01,158,Customer_78,Seville,T-Shirt,Clothing,1,945,0.05,Cash,25.0,1.0,922.75
+238,2024-10-14,278,Customer_174,Madrid,Smartphone,Electronics,4,423,,PayPal,23.0,4.0,
+239,2024-01-18,248,Customer_141,Zaragoza,Calculator,Education,2,553,0.0,Card,14.0,1.0,1120.0
+240,2024-12-10,121,Customer_92,Bilbao,Mechanical Keyboard,Gaming,4,745,0.1,Card,24.0,3.0,2706.0
+241,2024-04-04,250,Customer_88,Seville,Lamp,Home,5,222,0.15,Card,29.0,2.0,972.5
+242,2024-07-09,217,Customer_19,Malaga,Gaming Headset,Gaming,5,710,0.0,,26.0,3.0,3576.0
+243,2024-07-04,243,Customer_72,Madrid,Gaming Headset,Gaming,4,376,0.0,PayPal,7.0,2.0,1511.0
+244,2024-01-10,248,Customer_128,Zaragoza,Calculator,Education,1,909,0.1,Bank Transfer,12.0,2.0,830.1
+245,2024-03-26,189,Customer_58,Zaragoza,Pants,Clothing,2,946,0.2,PayPal,11.0,4.0,1524.6000000000001
+246,2024-03-15,243,Customer_70,Valencia,Keyboard,Electronics,1,427,0.2,Card,27.0,4.0,368.6
+247,2024-06-02,136,Customer_54,Malaga,Desk,Home,5,141,0.15,Card,12.0,3.0,611.25
+248,2024-09-29,218,Customer_71,Seville,Vacuum Cleaner,Home,4,197,0.0,Card,15.0,4.0,803.0
+249,2024-09-10,123,Customer_162,Zaragoza,Gaming Headset,Gaming,5,345,0.05,Cash,25.0,4.0,1663.75
+250,2024-05-31,208,Customer_76,Zaragoza,Sneakers,Clothing,4,924,0.0,Cash,16.0,3.0,3712.0
+251,2024-08-15,193,Customer_183,Madrid,Gaming Chair,Gaming,4,713,0.1,Bank Transfer,18.0,5.0,2584.8
+252,2024-11-08,217,Customer_45,Madrid,Smartphone,Electronics,4,122,0.1,Card,29.0,3.0,468.2
+253,2024-03-15,202,Customer_137,Barcelona,Mechanical Keyboard,Gaming,4,761,0.1,PayPal,17.0,4.0,2756.6
+254,2024-04-16,212,Customer_94,Zaragoza,Book,Education,4,582,0.05,Cash,20.0,3.0,2231.6
+255,2024-02-04,145,Customer_154,Valencia,Notebook,Education,1,886,,Card,23.0,3.0,
+256,2024-07-10,104,Customer_100,Zaragoza,Pen,Education,5,989,0.0,Cash,,2.0,
+257,2024-04-09,169,,Zaragoza,Backpack,Accessories,2,940,0.0,Cash,26.0,,1906.0
+258,2024-02-05,257,Customer_152,Seville,Belt,Accessories,4,578,0.15,Cash,26.0,1.0,1991.2
+259,2024-09-26,219,Customer_138,Zaragoza,Controller,Gaming,4,912,0.1,Bank Transfer,25.0,,3308.2000000000003
+260,2024-08-15,283,Customer_107,Seville,Sofa,Home,5,591,0.15,,11.0,5.0,2522.75
+261,2024-01-07,169,Customer_127,Malaga,Coffee Maker,Home,1,542,0.15,,20.0,1.0,480.7
+262,2024-06-13,157,Customer_21,Barcelona,Sneakers,Clothing,5,435,0.05,Card,14.0,1.0,2080.25
+263,2024-12-10,184,Customer_128,Seville,T-Shirt,Clothing,5,993,0.0,Card,21.0,3.0,4986.0
+264,2024-11-22,185,Customer_33,Madrid,Book,Education,1,187,0.2,PayPal,6.0,2.0,155.6
+265,2024-03-26,276,Customer_17,Barcelona,Book,Education,2,37,0.05,Cash,13.0,1.0,83.3
+266,2024-01-02,121,Customer_112,Madrid,Controller,Gaming,2,586,0.05,Cash,23.0,,1136.3999999999999
+267,2024-02-28,237,Customer_99,Valencia,Lamp,Home,3,646,0.15,Bank Transfer,26.0,4.0,1673.3
+268,2024-08-01,242,Customer_120,Bilbao,Camera,Electronics,5,541,0.05,Bank Transfer,6.0,4.0,2575.75
+269,2024-10-10,125,Customer_113,Malaga,Mechanical Keyboard,Gaming,4,791,0.1,Cash,11.0,2.0,2858.6
+270,2024-08-14,105,Customer_167,Seville,Camera,Electronics,3,977,0.15,Bank Transfer,3.0,2.0,2494.35
+271,2024-09-23,111,Customer_74,Seville,Tablet,Electronics,2,436,0.1,PayPal,7.0,3.0,791.8000000000001
+272,2024-02-11,159,Customer_198,Seville,Headphones,Electronics,5,606,0.0,Cash,17.0,2.0,3047.0
+273,2024-08-07,228,Customer_8,Bilbao,Hoodie,Clothing,3,292,0.05,PayPal,13.0,1.0,845.1999999999999
+274,2024-02-01,236,Customer_12,Valencia,Belt,Accessories,3,622,0.15,Cash,8.0,3.0,1594.1
+275,2024-06-10,103,,Zaragoza,Mouse,Electronics,5,896,0.2,Cash,23.0,5.0,3607.0
+276,2024-10-07,247,Customer_162,Barcelona,Pants,Clothing,5,546,0.1,Cash,3.0,4.0,2460.0
+277,2024-05-13,159,Customer_172,Madrid,Gaming Chair,Gaming,3,710,0.15,Bank Transfer,,4.0,
+278,2024-05-10,175,Customer_30,Barcelona,Desk,Home,4,466,0.2,PayPal,26.0,2.0,1517.2
+279,2024-06-28,133,Customer_41,Valencia,Pen,Education,2,199,0.0,Bank Transfer,23.0,3.0,421.0
+280,2024-05-18,193,Customer_15,Valencia,Lamp,Home,3,962,0.0,Bank Transfer,7.0,4.0,2893.0
+281,2024-09-04,255,Customer_47,Malaga,Headphones,Electronics,5,281,0.05,Cash,4.0,3.0,1338.75
+282,2024-10-29,137,Customer_143,Malaga,Headphones,Electronics,4,10,0.1,Card,6.0,2.0,42.0
+283,2024-02-08,236,,Seville,Jacket,Clothing,5,958,0.15,Card,16.0,4.0,4087.5
+284,2024-03-31,197,Customer_120,Zaragoza,Coffee Maker,Home,1,655,0.1,Cash,29.0,3.0,618.5
+285,2024-03-24,212,Customer_25,Zaragoza,Mechanical Keyboard,Gaming,5,849,0.1,Cash,21.0,3.0,3841.5
+286,2024-10-01,127,Customer_173,Malaga,Gaming Headset,Gaming,1,92,0.1,Cash,5.0,2.0,87.8
+287,2024-04-29,265,Customer_181,Bilbao,Tablet,Electronics,4,384,0.0,PayPal,21.0,4.0,1557.0
+288,2024-03-29,241,Customer_53,Valencia,Keyboard,Electronics,1,329,0.0,Card,26.0,4.0,355.0
+289,2024-12-26,224,Customer_110,Zaragoza,Jacket,Clothing,4,77,0.15,Card,10.0,2.0,271.8
+290,2024-03-04,149,Customer_149,,Notebook,Education,1,441,0.15,PayPal,5.0,3.0,379.84999999999997
+291,2024-07-19,288,Customer_137,Seville,Watch,Accessories,3,693,0.0,Bank Transfer,23.0,5.0,2102.0
+292,2024-03-16,273,Customer_47,Malaga,Smartphone,Electronics,1,17,,Card,25.0,4.0,
+293,2024-06-05,278,Customer_132,Malaga,T-Shirt,Clothing,4,614,0.2,Bank Transfer,21.0,4.0,1985.8000000000002
+294,2024-12-07,293,Customer_162,Valencia,Belt,Accessories,4,415,0.15,Bank Transfer,15.0,3.0,1426.0
+295,2024-10-09,235,Customer_124,Barcelona,Laptop,Electronics,1,731,0.0,Card,14.0,2.0,745.0
+296,2024-08-24,183,Customer_56,Madrid,Monitor,Electronics,5,762,0.1,Card,10.0,3.0,3439.0
+297,2024-12-18,189,Customer_39,Bilbao,Notebook,Education,1,311,0.0,Card,10.0,3.0,321.0
+298,2024-10-31,140,Customer_17,Bilbao,Camera,Electronics,2,372,0.0,Bank Transfer,11.0,5.0,755.0
+299,2024-11-28,226,Customer_46,Bilbao,Jacket,Clothing,5,713,,Card,16.0,3.0,
+300,2024-09-24,288,Customer_161,Bilbao,Glasses,Accessories,4,593,0.2,Cash,23.0,5.0,1920.6000000000001
+301,2024-08-02,276,Customer_175,Seville,Backpack,Accessories,5,529,0.0,Cash,29.0,5.0,2674.0
+302,2024-05-26,255,Customer_168,Seville,Lamp,Home,4,999,0.0,,6.0,2.0,4002.0
+303,2024-10-11,204,Customer_194,Valencia,Headphones,Electronics,2,764,0.0,Bank Transfer,9.0,2.0,1537.0
+304,2024-09-15,183,Customer_198,Valencia,Notebook,Education,2,572,0.0,Card,27.0,4.0,1171.0
+305,2024-09-24,262,Customer_65,Malaga,Chair,Home,3,921,,Card,19.0,1.0,
+306,2024-10-20,127,Customer_21,Zaragoza,Chair,Home,5,583,0.0,Bank Transfer,27.0,1.0,2942.0
+307,2024-01-30,287,Customer_108,Barcelona,Desk,Home,3,438,0.0,PayPal,23.0,2.0,1337.0
+308,2024-02-17,259,Customer_57,Zaragoza,Pants,Clothing,4,181,0.0,PayPal,25.0,3.0,749.0
+309,2024-02-25,164,Customer_193,Malaga,Watch,Accessories,2,449,0.15,PayPal,7.0,4.0,770.3
+310,2024-05-05,238,Customer_49,Madrid,Hoodie,Clothing,2,453,0.05,Cash,5.0,3.0,865.6999999999999
+311,2024-11-16,130,Customer_132,Madrid,Pen,Education,2,697,0.15,,26.0,4.0,1210.8999999999999
+312,2024-06-02,254,Customer_174,Zaragoza,Chair,Home,3,588,0.1,Bank Transfer,15.0,4.0,1602.6000000000001
+313,2024-01-30,269,Customer_122,Bilbao,T-Shirt,Clothing,3,827,0.1,Card,17.0,5.0,2249.9
+314,2024-07-19,212,Customer_29,Bilbao,Desk,Home,5,44,0.15,Bank Transfer,20.0,4.0,207.0
+315,2024-10-31,240,Customer_162,Bilbao,Mechanical Keyboard,Gaming,1,118,0.15,Cash,7.0,5.0,107.3
+316,2024-02-20,184,Customer_174,Malaga,Calculator,Education,3,908,0.05,PayPal,4.0,5.0,2591.7999999999997
+317,2024-04-01,290,Customer_24,Bilbao,Pen,Education,3,368,0.15,Bank Transfer,21.0,1.0,959.4
+318,2024-09-29,198,Customer_82,Zaragoza,Calculator,Education,2,148,0.15,Card,21.0,5.0,272.6
+319,2024-04-10,263,Customer_118,Valencia,Coffee Maker,Home,5,862,0.15,Bank Transfer,7.0,1.0,3670.5
+320,2024-09-02,248,Customer_139,Malaga,Hoodie,Clothing,2,276,0.2,PayPal,17.0,4.0,458.6
+321,2024-05-26,253,Customer_48,Seville,Book,Education,4,946,0.05,PayPal,14.0,1.0,3608.7999999999997
+322,2024-07-21,291,Customer_179,Bilbao,Belt,Accessories,2,237,,Cash,3.0,3.0,
+323,2024-06-11,147,Customer_73,Seville,T-Shirt,Clothing,4,956,0.15,Card,9.0,5.0,3259.4
+324,2024-11-20,112,Customer_175,Zaragoza,Laptop,Electronics,1,746,0.1,Card,8.0,3.0,679.4
+325,2024-10-24,163,Customer_126,Bilbao,Vacuum Cleaner,Home,5,735,0.1,PayPal,5.0,2.0,3312.5
+326,2024-08-09,146,Customer_163,Valencia,Backpack,Accessories,1,673,0.1,Cash,26.0,1.0,631.7
+327,2024-01-01,242,Customer_37,Bilbao,Sofa,Home,3,74,,PayPal,27.0,5.0,
+328,2024-07-12,290,Customer_104,Malaga,Pen,Education,1,136,0.0,Card,6.0,3.0,142.0
+329,2024-07-06,272,Customer_34,Bilbao,Vacuum Cleaner,Home,4,423,0.1,Card,5.0,3.0,1527.8
+330,2024-08-21,223,Customer_144,Zaragoza,Pants,Clothing,2,945,0.0,PayPal,25.0,2.0,1915.0
+331,2024-08-02,219,Customer_126,Malaga,Lamp,Home,2,22,0.15,Bank Transfer,4.0,3.0,41.4
+332,2024-06-06,280,Customer_13,Bilbao,Gaming Chair,Gaming,5,816,0.0,Bank Transfer,19.0,1.0,4099.0
+333,2024-01-10,299,Customer_54,Seville,Calculator,Education,1,290,0.0,PayPal,25.0,2.0,315.0
+334,2024-07-23,158,Customer_8,Barcelona,Vacuum Cleaner,Home,2,421,0.15,,23.0,4.0,738.6999999999999
+335,2024-07-22,148,Customer_79,Madrid,Controller,Gaming,2,769,0.05,Bank Transfer,13.0,1.0,1474.1
+336,2024-12-08,187,Customer_50,Madrid,Smartphone,Electronics,5,163,0.05,Cash,24.0,1.0,798.25
+337,2024-03-05,206,Customer_147,Madrid,Pen,Education,1,841,0.2,Bank Transfer,13.0,1.0,685.8000000000001
+338,2024-05-20,182,Customer_177,Zaragoza,Desk,Home,4,621,0.05,PayPal,17.0,3.0,2376.7999999999997
+339,2024-11-11,219,Customer_183,Barcelona,Glasses,Accessories,5,410,0.05,Bank Transfer,25.0,2.0,1972.5
+340,2024-01-11,116,Customer_196,Malaga,Book,Education,3,22,0.2,,3.0,4.0,55.800000000000004
+341,2024-10-19,141,Customer_145,Bilbao,Gaming Chair,Gaming,5,861,0.1,Cash,21.0,4.0,3895.5
+342,2024-08-23,204,Customer_124,Malaga,Belt,Accessories,1,364,0.05,Card,16.0,3.0,361.8
+343,2024-11-24,265,Customer_54,Zaragoza,Notebook,Education,5,406,0.15,Card,4.0,1.0,1729.5
+344,2024-09-30,102,Customer_28,Zaragoza,Watch,Accessories,5,758,0.05,,11.0,4.0,3611.5
+345,2024-09-08,112,Customer_57,Madrid,Watch,Accessories,4,497,0.0,Cash,6.0,,1994.0
+346,2024-06-13,201,Customer_24,Barcelona,Controller,Gaming,5,53,0.2,Cash,12.0,5.0,224.0
+347,2024-09-24,281,Customer_116,Bilbao,Headphones,Electronics,2,684,0.0,Bank Transfer,5.0,1.0,1373.0
+348,2024-12-05,218,Customer_156,Malaga,Headphones,Electronics,2,197,0.05,Card,8.0,1.0,382.29999999999995
+349,2024-06-23,261,Customer_165,Zaragoza,Backpack,Accessories,4,804,0.2,Bank Transfer,12.0,3.0,2584.8
+350,2024-11-08,225,Customer_12,Valencia,Book,Education,1,64,0.05,Card,9.0,4.0,69.8
+351,2024-09-20,299,Customer_45,,Watch,Accessories,4,632,0.1,Bank Transfer,11.0,3.0,2286.2000000000003
+352,2024-07-23,178,Customer_124,Malaga,Belt,Accessories,3,934,0.0,PayPal,4.0,2.0,2806.0
+353,2024-11-07,195,Customer_178,Valencia,Desk,Home,2,113,0.0,Bank Transfer,25.0,5.0,251.0
+354,2024-07-17,205,Customer_185,,Backpack,Accessories,1,538,0.1,Card,28.0,4.0,512.2
+355,2024-12-25,167,Customer_95,Seville,Coffee Maker,Home,5,348,0.1,Bank Transfer,15.0,5.0,1581.0
+356,2024-02-26,146,Customer_159,Madrid,Jacket,Clothing,1,696,0.15,Cash,8.0,4.0,599.6
+357,2024-12-26,153,Customer_161,Barcelona,Lamp,Home,1,891,0.2,Cash,22.0,4.0,734.8000000000001
+358,2024-10-20,161,Customer_86,Zaragoza,T-Shirt,Clothing,5,131,0.2,Cash,16.0,5.0,540.0
+359,2024-01-08,271,Customer_108,Madrid,Controller,Gaming,5,232,0.1,Card,8.0,5.0,1052.0
+360,2024-09-28,167,Customer_99,Seville,Hoodie,Clothing,2,532,0.15,PayPal,14.0,1.0,918.4
+361,2024-09-30,118,Customer_55,Zaragoza,T-Shirt,Clothing,1,341,0.1,,7.0,1.0,313.90000000000003
+362,2024-12-19,116,Customer_107,Valencia,Lamp,Home,4,629,0.1,Card,29.0,5.0,2293.4
+363,2024-02-08,180,Customer_187,Seville,Lamp,Home,5,371,0.15,PayPal,17.0,1.0,1593.75
+364,2024-03-14,135,Customer_101,Seville,Vacuum Cleaner,Home,5,95,0.15,PayPal,11.0,5.0,414.75
+365,2024-02-24,299,Customer_176,Valencia,Backpack,Accessories,3,990,0.05,Cash,10.0,2.0,2831.5
+366,2024-06-21,109,Customer_9,Zaragoza,Calculator,Education,1,358,0.1,PayPal,14.0,5.0,336.2
+367,2024-11-18,247,Customer_117,Zaragoza,T-Shirt,Clothing,3,138,0.0,Bank Transfer,9.0,1.0,423.0
+368,2024-04-25,192,Customer_181,Valencia,Jacket,Clothing,3,867,0.0,Cash,20.0,5.0,2621.0
+369,2024-04-25,186,Customer_10,Valencia,Watch,Accessories,2,778,0.05,Bank Transfer,28.0,5.0,1506.1999999999998
+370,2024-08-24,268,Customer_68,Bilbao,Laptop,Electronics,5,899,0.0,PayPal,19.0,2.0,4514.0
+371,2024-04-18,287,Customer_199,Malaga,Pants,Clothing,5,108,0.15,Bank Transfer,28.0,,487.0
+372,2024-03-24,242,Customer_116,Bilbao,Chair,Home,5,471,0.15,Card,25.0,2.0,2026.75
+373,2024-11-19,221,Customer_15,Valencia,Camera,Electronics,3,121,0.15,Card,16.0,1.0,324.55
+374,2024-01-24,123,Customer_4,Valencia,Tablet,Electronics,3,49,0.2,Cash,6.0,2.0,123.60000000000001
+375,2024-03-09,194,Customer_181,,Laptop,Electronics,5,257,,Card,25.0,5.0,
+376,2024-06-16,234,Customer_103,Zaragoza,Monitor,Electronics,1,709,,Card,27.0,2.0,
+377,2024-11-27,137,Customer_164,Malaga,Pen,Education,3,393,0.1,Card,24.0,4.0,1085.1000000000001
+378,2024-07-24,284,Customer_126,Valencia,Book,Education,2,315,0.2,Bank Transfer,27.0,3.0,531.0
+379,2024-09-28,158,Customer_31,Barcelona,Mechanical Keyboard,Gaming,5,319,0.2,Cash,10.0,1.0,1286.0
+380,2024-09-29,167,Customer_48,Seville,T-Shirt,Clothing,1,986,0.1,Bank Transfer,12.0,1.0,899.4
+381,2024-02-20,135,Customer_81,Madrid,Tablet,Electronics,5,878,0.0,Bank Transfer,3.0,,4393.0
+382,2024-05-05,156,Customer_81,Barcelona,Coffee Maker,Home,1,416,0.05,Bank Transfer,9.0,5.0,404.2
+383,2024-01-03,180,Customer_63,Madrid,Monitor,Electronics,1,150,0.15,PayPal,22.0,5.0,149.5
+384,2024-02-01,195,Customer_128,Seville,Calculator,Education,1,858,0.1,Cash,28.0,4.0,800.2
+385,2024-10-15,113,Customer_162,Bilbao,Tablet,Electronics,3,893,0.1,Bank Transfer,10.0,2.0,2421.1
+386,2024-06-16,182,Customer_193,Bilbao,Belt,Accessories,3,934,0.1,Bank Transfer,8.0,1.0,2529.8
+387,2024-03-20,222,Customer_43,Barcelona,Mechanical Keyboard,Gaming,5,249,0.1,,21.0,4.0,1141.5
+388,2024-11-08,171,,Zaragoza,Glasses,Accessories,4,437,0.05,PayPal,26.0,3.0,1686.6
+389,2024-04-22,111,Customer_126,Bilbao,T-Shirt,Clothing,3,188,0.05,Bank Transfer,22.0,4.0,557.8
+390,2024-11-29,168,Customer_118,Valencia,Calculator,Education,4,410,0.0,Card,7.0,1.0,1647.0
+391,2024-02-16,266,Customer_196,Madrid,Controller,Gaming,1,28,0.2,Card,29.0,2.0,51.400000000000006
+392,2024-01-29,123,Customer_82,Malaga,Backpack,Accessories,3,137,0.2,Cash,26.0,4.0,354.8
+393,2024-11-17,105,Customer_58,Bilbao,Laptop,Electronics,2,583,0.2,PayPal,12.0,1.0,944.8000000000001
+394,2024-08-06,276,Customer_71,Valencia,Gaming Chair,Gaming,5,91,0.05,Bank Transfer,22.0,1.0,454.25
+395,2024-06-14,121,Customer_154,Valencia,Lamp,Home,1,812,0.05,Bank Transfer,26.0,2.0,797.4
+396,2024-04-17,246,Customer_84,Valencia,Hoodie,Clothing,4,996,,Bank Transfer,24.0,4.0,
+397,2024-09-22,172,Customer_96,Zaragoza,Vacuum Cleaner,Home,5,811,0.1,Card,8.0,3.0,3657.5
+398,2024-03-23,253,Customer_10,Bilbao,Sneakers,Clothing,3,517,0.05,Bank Transfer,6.0,1.0,1479.4499999999998
+399,2024-10-10,292,Customer_113,Bilbao,Pants,Clothing,5,900,0.15,PayPal,4.0,,3829.0
+400,2024-03-13,145,Customer_106,Zaragoza,Laptop,Electronics,4,92,0.0,PayPal,12.0,4.0,380.0
+401,2024-08-31,184,Customer_127,Madrid,Gaming Chair,Gaming,2,379,0.1,PayPal,24.0,2.0,706.2
+402,2024-09-04,191,Customer_17,Valencia,Watch,Accessories,3,82,0.1,Card,28.0,3.0,249.4
+403,2024-09-01,250,Customer_111,Seville,Smartphone,Electronics,2,221,0.2,Bank Transfer,10.0,1.0,363.6
+404,2024-03-01,277,Customer_195,Zaragoza,Laptop,Electronics,5,308,0.05,Cash,10.0,3.0,1473.0
+405,2024-06-12,286,,Bilbao,Tablet,Electronics,2,615,0.05,PayPal,,3.0,
+406,2024-08-25,107,Customer_179,Zaragoza,Gaming Headset,Gaming,2,879,0.0,Cash,25.0,3.0,1783.0
+407,2024-10-10,196,Customer_182,Bilbao,Laptop,Electronics,5,399,0.1,Card,27.0,1.0,1822.5
+408,2024-05-02,287,Customer_168,Seville,Coffee Maker,Home,5,779,0.2,Cash,28.0,3.0,3144.0
+409,2024-03-03,249,Customer_139,Barcelona,Glasses,Accessories,5,344,0.15,Card,,2.0,
+410,2024-11-06,102,Customer_166,Barcelona,Pen,Education,5,884,0.15,,17.0,1.0,3774.0
+411,2024-12-13,120,Customer_199,Valencia,Keyboard,Electronics,5,934,0.2,Card,19.0,2.0,3755.0
+412,2024-05-19,287,Customer_27,Barcelona,Glasses,Accessories,3,973,0.2,Bank Transfer,3.0,4.0,2338.2000000000003
+413,2024-08-24,154,Customer_46,Malaga,Monitor,Electronics,5,328,0.05,PayPal,22.0,1.0,1580.0
+414,2024-07-31,160,Customer_137,Zaragoza,Pen,Education,2,186,0.05,Bank Transfer,28.0,1.0,381.4
+415,2024-03-16,294,Customer_158,Madrid,Calculator,Education,1,639,0.2,Bank Transfer,12.0,1.0,523.2
+416,2024-06-08,145,Customer_116,Malaga,Gaming Chair,Gaming,5,248,0.2,PayPal,25.0,5.0,1017.0
+417,2024-01-18,193,Customer_150,Zaragoza,Book,Education,5,459,0.2,Card,8.0,4.0,1844.0
+418,2024-05-17,214,Customer_164,Barcelona,Gaming Chair,Gaming,3,425,0.05,Card,21.0,2.0,1232.25
+419,2024-05-31,171,Customer_107,Bilbao,Desk,Home,3,215,0.1,Card,24.0,4.0,604.5
+420,2024-12-19,240,Customer_129,Barcelona,Keyboard,Electronics,1,28,0.1,Card,12.0,2.0,37.2
+421,2024-01-17,170,Customer_13,Bilbao,Pen,Education,1,254,0.2,Cash,9.0,2.0,212.20000000000002
+422,2024-03-02,116,Customer_171,Madrid,Tablet,Electronics,2,826,0.2,Bank Transfer,3.0,1.0,1324.6000000000001
+423,2024-05-23,124,Customer_54,Seville,Calculator,Education,5,638,0.1,Card,28.0,4.0,2899.0
+424,2024-04-27,298,Customer_157,Valencia,Monitor,Electronics,1,607,0.0,Bank Transfer,21.0,4.0,628.0
+425,2024-01-30,156,Customer_146,Valencia,Sofa,Home,5,792,0.1,PayPal,13.0,5.0,3577.0
+426,2024-11-30,215,Customer_57,Madrid,Vacuum Cleaner,Home,4,760,0.0,Card,10.0,4.0,3050.0
+427,2024-08-08,166,Customer_83,Valencia,Lamp,Home,5,566,0.15,Cash,29.0,2.0,2434.5
+428,2024-11-26,221,Customer_107,Valencia,Mechanical Keyboard,Gaming,3,960,0.15,Cash,29.0,4.0,2477.0
+429,2024-07-25,147,Customer_153,Seville,T-Shirt,Clothing,1,914,0.15,PayPal,4.0,5.0,780.9
+430,2024-07-27,198,Customer_192,Seville,Smartphone,Electronics,2,878,0.2,Card,9.0,2.0,1413.8000000000002
+431,2024-08-02,230,Customer_21,Barcelona,Sneakers,Clothing,1,904,0.15,PayPal,8.0,5.0,776.4
+432,2024-09-25,110,Customer_54,Valencia,Chair,Home,5,479,0.05,Card,14.0,2.0,2289.25
+433,2024-07-25,179,Customer_81,Barcelona,Calculator,Education,2,615,0.15,Cash,12.0,,1057.5
+434,2024-08-26,294,Customer_166,Valencia,Desk,Home,3,867,0.05,Cash,19.0,1.0,2489.95
+435,2024-12-21,234,Customer_22,Barcelona,Book,Education,5,165,0.2,Bank Transfer,28.0,5.0,688.0
+436,2024-12-05,260,Customer_28,Madrid,Calculator,Education,4,489,0.15,Card,28.0,5.0,1690.6
+437,2024-11-11,219,Customer_46,Barcelona,Controller,Gaming,5,414,0.1,PayPal,17.0,5.0,1880.0
+438,2024-08-17,245,Customer_2,Valencia,Gaming Chair,Gaming,3,513,0.2,Card,9.0,5.0,1240.2
+439,2024-10-13,190,Customer_61,Barcelona,Gaming Chair,Gaming,3,285,0.15,Bank Transfer,13.0,5.0,739.75
+440,2024-10-17,286,Customer_149,Valencia,Calculator,Education,3,360,0.2,Cash,15.0,1.0,879.0
+441,2024-07-01,285,Customer_99,Valencia,Sneakers,Clothing,5,812,0.05,PayPal,19.0,4.0,3876.0
+442,2024-03-01,128,Customer_127,Valencia,Book,Education,5,147,0.1,Bank Transfer,27.0,4.0,688.5
+443,2024-12-08,251,Customer_139,Zaragoza,Lamp,Home,5,948,0.0,Cash,22.0,3.0,4762.0
+444,2024-02-19,231,Customer_113,Barcelona,Watch,Accessories,3,910,0.1,PayPal,23.0,4.0,2480.0
+445,2024-02-24,281,Customer_120,Malaga,Gaming Chair,Gaming,3,297,0.1,Bank Transfer,20.0,3.0,821.9
+446,2024-06-30,249,Customer_83,Madrid,Pen,Education,5,352,0.0,PayPal,29.0,1.0,1789.0
+447,2024-04-02,273,Customer_142,Barcelona,Watch,Accessories,4,415,0.05,PayPal,17.0,1.0,1594.0
+448,2024-08-09,265,Customer_131,Seville,Sofa,Home,3,52,0.15,PayPal,10.0,4.0,142.6
+449,2024-08-17,165,Customer_36,Zaragoza,Vacuum Cleaner,Home,5,982,0.05,Cash,7.0,,4671.5
+450,2024-10-22,257,Customer_128,Seville,Sneakers,Clothing,3,159,0.15,PayPal,10.0,5.0,415.45
+451,2024-06-29,187,Customer_73,Valencia,Controller,Gaming,3,528,0.2,Bank Transfer,29.0,3.0,1296.2
+452,2024-08-09,209,Customer_20,Seville,Watch,Accessories,2,474,0.0,,10.0,5.0,958.0
+453,2024-01-11,197,Customer_178,Malaga,Calculator,Education,4,954,0.0,PayPal,,5.0,
+454,2024-02-21,114,Customer_84,Valencia,Lamp,Home,3,285,0.05,Card,8.0,2.0,820.25
+455,2024-12-15,155,Customer_60,Barcelona,Gaming Chair,Gaming,4,65,,Bank Transfer,16.0,5.0,
+456,2024-10-08,185,Customer_4,Malaga,Watch,Accessories,4,646,0.2,Cash,6.0,5.0,2073.2000000000003
+457,2024-07-10,109,Customer_168,Zaragoza,Gaming Headset,Gaming,2,40,,,16.0,5.0,
+458,2024-11-08,282,,Bilbao,Sneakers,Clothing,4,455,0.0,PayPal,3.0,2.0,1823.0
+459,2024-04-15,114,Customer_63,Malaga,Sofa,Home,5,98,0.05,Bank Transfer,21.0,4.0,486.5
+460,2024-03-22,176,Customer_191,Seville,Book,Education,1,49,0.15,PayPal,28.0,3.0,69.65
+461,2024-10-21,295,Customer_187,Madrid,Gaming Headset,Gaming,4,336,0.0,PayPal,5.0,2.0,1349.0
+462,2024-03-17,287,Customer_90,Zaragoza,Mechanical Keyboard,Gaming,5,886,0.0,Bank Transfer,19.0,5.0,4449.0
+463,2024-07-09,265,Customer_120,Seville,Mechanical Keyboard,Gaming,4,560,0.0,Card,15.0,3.0,2255.0
+464,2024-07-26,249,Customer_96,Bilbao,Gaming Headset,Gaming,4,652,0.2,Cash,24.0,2.0,2110.4
+465,2024-06-25,158,Customer_31,Bilbao,Gaming Chair,Gaming,3,915,0.1,Bank Transfer,29.0,4.0,2499.5
+466,2024-03-24,226,Customer_150,Seville,Notebook,Education,4,354,0.0,Card,23.0,2.0,1439.0
+467,2024-07-23,180,Customer_182,Seville,Calculator,Education,2,635,0.0,Card,22.0,4.0,1292.0
+468,2024-08-06,208,Customer_23,Zaragoza,Mouse,Electronics,5,282,0.05,PayPal,10.0,2.0,1349.5
+469,2024-07-07,115,Customer_119,Barcelona,T-Shirt,Clothing,3,790,0.2,Cash,19.0,4.0,1915.0
+470,2024-09-25,270,Customer_94,Bilbao,Sofa,Home,5,617,0.05,PayPal,16.0,2.0,2946.75
+471,2024-12-29,152,Customer_128,Seville,Camera,Electronics,3,637,0.0,Cash,22.0,2.0,1933.0
+472,2024-11-26,197,Customer_9,Malaga,Laptop,Electronics,4,658,0.0,PayPal,14.0,3.0,2646.0
+473,2024-04-16,141,Customer_190,Valencia,Monitor,Electronics,1,962,0.1,Bank Transfer,14.0,1.0,879.8000000000001
+474,2024-02-25,233,Customer_86,Barcelona,Jacket,Clothing,1,425,0.05,Cash,23.0,5.0,426.75
+475,2024-05-18,187,Customer_49,Bilbao,Book,Education,3,831,0.0,Bank Transfer,19.0,3.0,2512.0
+476,2024-02-07,218,Customer_37,Valencia,Coffee Maker,Home,4,282,0.1,PayPal,26.0,4.0,1041.2
+477,2024-09-25,151,Customer_58,Madrid,Backpack,Accessories,2,186,,Card,6.0,2.0,
+478,2024-12-20,203,Customer_184,Valencia,Glasses,Accessories,4,503,0.1,PayPal,28.0,4.0,1838.8
+479,2024-05-16,210,Customer_144,Seville,Smartphone,Electronics,2,825,0.0,Bank Transfer,14.0,,1664.0
+480,2024-04-27,172,Customer_26,Seville,Gaming Chair,Gaming,1,520,0.05,PayPal,5.0,2.0,499.0
+481,2024-10-09,212,Customer_15,Valencia,Coffee Maker,Home,3,161,0.2,,5.0,2.0,391.40000000000003
+482,2024-12-05,239,Customer_132,Malaga,Monitor,Electronics,4,291,0.05,PayPal,25.0,2.0,1130.8
+483,2024-12-05,276,Customer_116,Zaragoza,Keyboard,Electronics,1,587,0.1,Card,28.0,5.0,556.3000000000001
+484,2024-09-06,209,Customer_180,Malaga,Gaming Chair,Gaming,1,893,0.2,Cash,17.0,2.0,731.4000000000001
+485,2024-12-28,211,Customer_108,Malaga,Monitor,Electronics,1,899,0.2,Bank Transfer,8.0,1.0,727.2
+486,2024-02-09,237,Customer_89,Seville,Glasses,Accessories,2,670,0.15,Card,5.0,3.0,1144.0
+487,2024-02-25,286,Customer_102,Bilbao,Hoodie,Clothing,5,899,0.2,,23.0,5.0,3619.0
+488,2024-04-17,175,Customer_167,Barcelona,Tablet,Electronics,2,458,0.15,,21.0,3.0,799.6
+489,2024-04-12,285,Customer_184,Malaga,Hoodie,Clothing,5,447,0.15,Cash,28.0,1.0,1927.75
+490,2024-11-16,290,Customer_182,Barcelona,Watch,Accessories,4,906,0.2,Card,17.0,1.0,2916.2000000000003
+491,2024-05-20,244,Customer_166,Madrid,Keyboard,Electronics,3,217,0.0,PayPal,19.0,2.0,670.0
+492,2024-10-09,112,Customer_159,Bilbao,Gaming Chair,Gaming,3,375,0.2,PayPal,17.0,5.0,917.0
+493,2024-01-26,146,Customer_5,Barcelona,Sneakers,Clothing,5,991,0.05,PayPal,19.0,1.0,4726.25
+494,2024-09-29,113,Customer_13,Malaga,Controller,Gaming,3,457,0.05,PayPal,20.0,4.0,1322.45
+495,2024-12-02,262,Customer_147,Seville,Glasses,Accessories,3,584,0.1,,17.0,4.0,1593.8
+496,2024-02-19,164,Customer_99,Seville,T-Shirt,Clothing,4,881,0.2,Card,19.0,3.0,2838.2000000000003
+497,2024-07-26,243,Customer_190,Seville,Controller,Gaming,5,889,0.15,,10.0,3.0,3788.25
+498,2024-06-07,144,Customer_194,Malaga,Desk,Home,5,203,0.1,PayPal,24.0,3.0,937.5
+499,2024-10-12,245,Customer_114,Bilbao,Glasses,Accessories,2,134,0.0,Card,18.0,3.0,286.0
+500,2024-12-15,233,Customer_184,Barcelona,Calculator,Education,4,619,0.1,Card,15.0,5.0,2243.4
+501,2024-04-05,105,Customer_112,Valencia,Mechanical Keyboard,Gaming,4,102,0.05,Bank Transfer,20.0,2.0,407.59999999999997
+502,2024-12-02,140,Customer_133,Zaragoza,T-Shirt,Clothing,3,820,0.0,PayPal,6.0,4.0,2466.0
+503,2024-01-03,236,Customer_60,Seville,Gaming Headset,Gaming,1,989,0.1,Bank Transfer,,3.0,
+504,2024-10-05,182,Customer_125,Malaga,Gaming Chair,Gaming,2,122,0.1,Card,11.0,,230.6
+505,2024-03-14,157,Customer_94,Malaga,Belt,Accessories,1,933,0.05,Bank Transfer,15.0,1.0,901.3499999999999
+506,2024-01-11,184,Customer_149,Zaragoza,Laptop,Electronics,3,125,0.05,Card,12.0,3.0,368.25
+507,2024-02-23,174,Customer_16,Madrid,Camera,Electronics,2,853,0.0,Bank Transfer,12.0,2.0,1718.0
+508,2024-12-29,274,Customer_48,Barcelona,Coffee Maker,Home,5,196,0.05,PayPal,18.0,1.0,949.0
+509,2024-10-09,178,Customer_72,Malaga,Watch,Accessories,4,767,0.05,Bank Transfer,28.0,3.0,2942.6
+510,2024-03-03,219,Customer_36,Bilbao,Gaming Headset,Gaming,4,21,0.2,PayPal,13.0,,80.2
+511,2024-04-10,257,Customer_151,Zaragoza,Notebook,Education,4,805,0.2,Cash,17.0,4.0,2593.0
+512,2024-10-01,205,Customer_21,Bilbao,Pen,Education,4,390,0.2,Bank Transfer,5.0,4.0,1253.0
+513,2024-12-21,129,Customer_45,Valencia,Watch,Accessories,4,290,0.15,Bank Transfer,4.0,2.0,990.0
+514,2024-11-24,246,Customer_38,Zaragoza,Chair,Home,3,839,0.2,PayPal,6.0,4.0,2019.6000000000001
+515,2024-01-05,247,Customer_87,Zaragoza,Headphones,Electronics,1,297,0.15,Bank Transfer,20.0,2.0,272.45
+516,2024-03-17,141,Customer_137,Barcelona,Notebook,Education,2,845,0.2,Bank Transfer,14.0,2.0,1366.0
+517,2024-07-07,258,Customer_83,Malaga,Glasses,Accessories,2,487,0.1,Card,27.0,5.0,903.6
+518,2024-09-29,195,Customer_144,Zaragoza,Coffee Maker,Home,4,147,0.05,Bank Transfer,4.0,4.0,562.6
+519,2024-01-04,170,Customer_154,Malaga,Calculator,Education,3,97,0.0,Cash,13.0,5.0,304.0
+520,2024-06-29,205,Customer_199,Barcelona,Glasses,Accessories,1,234,0.1,Cash,3.0,4.0,213.6
+521,2024-06-19,174,Customer_195,Seville,Belt,Accessories,3,419,,Bank Transfer,10.0,2.0,
+522,2024-11-11,281,Customer_30,Seville,Coffee Maker,Home,1,191,0.05,Cash,19.0,,200.45
+523,2024-11-28,204,Customer_118,Barcelona,Watch,Accessories,5,787,0.15,Bank Transfer,12.0,1.0,3356.75
+524,2024-12-28,126,Customer_41,Barcelona,Notebook,Education,5,543,0.0,PayPal,22.0,2.0,2737.0
+525,2024-07-19,109,Customer_96,Madrid,Sofa,Home,2,21,0.0,Cash,14.0,2.0,56.0
+526,2024-06-12,251,Customer_155,Barcelona,Glasses,Accessories,4,587,0.0,Bank Transfer,21.0,4.0,2369.0
+527,2024-12-05,224,Customer_103,Bilbao,Keyboard,Electronics,2,294,0.15,Cash,7.0,4.0,506.8
+528,2024-05-29,297,Customer_36,Bilbao,Controller,Gaming,5,667,0.05,PayPal,28.0,4.0,3196.25
+529,2024-06-12,247,Customer_18,Zaragoza,Controller,Gaming,5,365,0.0,Bank Transfer,3.0,5.0,1828.0
+530,2024-08-18,297,Customer_140,Madrid,Calculator,Education,3,974,0.15,Card,23.0,3.0,2506.7
+531,2024-04-07,104,Customer_109,Valencia,Gaming Chair,Gaming,4,410,0.0,PayPal,24.0,4.0,1664.0
+532,2024-03-23,209,Customer_182,Zaragoza,Pants,Clothing,1,254,0.1,Bank Transfer,19.0,4.0,247.6
+533,2024-11-21,252,Customer_95,Zaragoza,Calculator,Education,4,300,0.2,Cash,11.0,5.0,971.0
+534,2024-07-30,271,Customer_87,Valencia,Book,Education,4,740,0.0,Bank Transfer,10.0,1.0,2970.0
+535,2024-01-20,145,Customer_195,Madrid,Mechanical Keyboard,Gaming,3,934,0.05,Bank Transfer,18.0,3.0,2679.9
+536,2024-04-21,278,Customer_161,Valencia,Chair,Home,1,858,0.05,PayPal,22.0,,837.0999999999999
+537,2024-10-02,172,Customer_167,Seville,Hoodie,Clothing,3,373,0.15,Bank Transfer,22.0,5.0,973.15
+538,2024-07-06,284,Customer_86,Seville,Gaming Headset,Gaming,3,694,0.1,PayPal,15.0,5.0,1888.8
+539,2024-12-11,214,Customer_26,Malaga,Book,Education,3,220,0.15,Bank Transfer,10.0,2.0,571.0
+540,2024-09-24,282,Customer_11,Barcelona,Pen,Education,1,29,0.1,Cash,18.0,3.0,44.1
+541,2024-08-17,212,Customer_170,Seville,Pants,Clothing,2,436,0.1,Card,8.0,4.0,792.8000000000001
+542,2024-11-19,252,Customer_140,Barcelona,Pants,Clothing,4,895,0.1,Cash,9.0,5.0,3231.0
+543,2024-03-28,220,Customer_13,Madrid,Mechanical Keyboard,Gaming,3,572,0.2,Card,7.0,,1379.8000000000002
+544,2024-01-07,209,Customer_122,,Controller,Gaming,1,125,0.15,PayPal,13.0,1.0,119.25
+545,2024-01-26,252,Customer_54,Bilbao,Gaming Chair,Gaming,5,800,0.05,Bank Transfer,13.0,1.0,3813.0
+546,2024-07-26,257,Customer_93,Bilbao,Headphones,Electronics,3,807,0.15,Bank Transfer,19.0,3.0,2076.85
+547,2024-03-04,265,Customer_64,Malaga,Mechanical Keyboard,Gaming,1,956,,Card,29.0,5.0,
+548,2024-05-17,284,Customer_135,Bilbao,Vacuum Cleaner,Home,1,731,0.0,Cash,,2.0,
+549,2024-07-06,261,Customer_4,Madrid,Gaming Headset,Gaming,4,682,0.0,PayPal,,5.0,
+550,2024-10-17,107,Customer_152,Valencia,T-Shirt,Clothing,4,522,0.05,PayPal,11.0,5.0,1994.6
+551,2024-05-25,255,Customer_157,Valencia,Desk,Home,3,820,0.1,Bank Transfer,16.0,1.0,2230.0
+552,2024-02-08,231,Customer_30,Zaragoza,Pants,Clothing,4,430,0.0,Cash,9.0,2.0,1729.0
+553,2024-06-29,298,Customer_1,Malaga,T-Shirt,Clothing,4,277,0.15,Cash,20.0,2.0,961.8
+554,2024-04-10,245,Customer_95,Zaragoza,Lamp,Home,5,399,,Card,10.0,,
+555,2024-04-27,193,Customer_155,Malaga,Gaming Chair,Gaming,2,42,0.05,Card,7.0,4.0,86.8
+556,2024-07-08,216,Customer_15,Barcelona,Gaming Chair,Gaming,4,768,0.2,PayPal,3.0,3.0,2460.6000000000004
+557,2024-07-04,260,Customer_108,Valencia,Pen,Education,2,268,0.1,Bank Transfer,20.0,4.0,502.40000000000003
+558,2024-04-07,192,Customer_22,Barcelona,Coffee Maker,Home,4,900,0.05,PayPal,6.0,1.0,3426.0
+559,2024-05-23,194,,Malaga,Controller,Gaming,1,512,0.0,PayPal,23.0,3.0,535.0
+560,2024-08-02,296,Customer_42,Bilbao,Glasses,Accessories,1,274,0.05,PayPal,15.0,5.0,275.3
+561,2024-05-02,210,Customer_131,Valencia,T-Shirt,Clothing,3,816,0.05,Cash,17.0,5.0,2342.6
+562,2024-12-14,246,,Malaga,Watch,Accessories,3,527,0.15,Cash,17.0,5.0,1360.85
+563,2024-05-15,186,,Bilbao,Glasses,Accessories,4,700,0.2,Bank Transfer,5.0,5.0,2245.0
+564,2024-01-01,109,Customer_110,Madrid,Headphones,Electronics,5,336,0.05,Card,11.0,1.0,1607.0
+565,2024-10-05,270,Customer_134,Malaga,Desk,Home,1,474,0.15,Card,28.0,1.0,430.9
+566,2024-05-25,158,Customer_188,,Jacket,Clothing,2,199,0.2,Card,13.0,4.0,331.40000000000003
+567,2024-08-07,167,,Madrid,Glasses,Accessories,3,681,0.0,Cash,10.0,4.0,2053.0
+568,2024-04-27,181,Customer_111,Barcelona,T-Shirt,Clothing,5,278,0.2,Cash,27.0,4.0,1139.0
+569,2024-04-23,210,Customer_183,Valencia,Chair,Home,2,184,0.15,Bank Transfer,17.0,5.0,329.8
+570,2024-07-11,150,Customer_171,Malaga,Hoodie,Clothing,2,759,0.2,Cash,14.0,1.0,1228.4
+571,2024-01-28,222,Customer_180,Bilbao,Gaming Headset,Gaming,2,85,0.15,Cash,29.0,1.0,173.5
+572,2024-05-05,186,Customer_54,Zaragoza,Monitor,Electronics,2,620,0.05,PayPal,5.0,5.0,1183.0
+573,2024-08-01,184,Customer_26,Bilbao,Belt,Accessories,3,453,0.2,Card,16.0,4.0,1103.2
+574,2024-05-25,186,Customer_149,Madrid,Laptop,Electronics,3,73,0.1,Bank Transfer,13.0,5.0,210.1
+575,2024-06-18,234,Customer_50,Seville,Hoodie,Clothing,4,475,0.1,Bank Transfer,17.0,3.0,1727.0
+576,2024-03-30,139,Customer_112,Bilbao,Gaming Headset,Gaming,1,254,0.2,Card,27.0,5.0,230.20000000000002
+577,2024-01-25,157,Customer_41,Zaragoza,Mouse,Electronics,4,110,0.2,Bank Transfer,19.0,4.0,371.0
+578,2024-12-20,251,Customer_19,Barcelona,Monitor,Electronics,5,84,0.05,PayPal,10.0,3.0,409.0
+579,2024-06-01,272,Customer_177,Seville,Headphones,Electronics,5,353,0.2,Cash,5.0,1.0,1417.0
+580,2024-01-25,115,Customer_182,Valencia,T-Shirt,Clothing,1,921,0.05,Card,21.0,3.0,895.9499999999999
+581,2024-12-25,282,Customer_146,Barcelona,Smartphone,Electronics,3,490,0.05,Card,18.0,4.0,1414.5
+582,2024-02-08,130,Customer_10,Zaragoza,Book,Education,5,643,0.0,Card,18.0,3.0,3233.0
+583,2024-07-09,267,Customer_9,Bilbao,Backpack,Accessories,4,609,0.15,Card,11.0,4.0,2081.6
+584,2024-03-09,104,Customer_20,Malaga,Desk,Home,1,281,0.1,Cash,27.0,4.0,279.9
+585,2024-07-07,194,Customer_105,Valencia,Chair,Home,5,781,0.05,PayPal,15.0,,3724.75
+586,2024-10-24,240,Customer_164,Bilbao,Mechanical Keyboard,Gaming,1,999,0.2,PayPal,13.0,3.0,812.2
+587,2024-09-02,155,Customer_60,Malaga,Notebook,Education,4,82,,,9.0,2.0,
+588,2024-08-10,188,Customer_31,Barcelona,Calculator,Education,5,215,0.05,PayPal,21.0,5.0,1042.25
+589,2024-05-01,202,Customer_106,Malaga,Glasses,Accessories,1,502,0.05,Cash,27.0,5.0,503.9
+590,2024-07-10,168,Customer_59,Seville,T-Shirt,Clothing,3,603,0.1,Bank Transfer,24.0,4.0,1652.1000000000001
+591,2024-07-01,113,Customer_177,Valencia,Gaming Headset,Gaming,1,333,0.0,Cash,14.0,3.0,347.0
+592,2024-03-12,179,Customer_83,Barcelona,Glasses,Accessories,3,314,0.0,Card,18.0,3.0,960.0
+593,2024-01-06,251,Customer_146,Malaga,Book,Education,3,531,0.05,Cash,6.0,1.0,1519.35
+594,2024-01-26,226,Customer_115,Zaragoza,Notebook,Education,1,448,0.0,Cash,16.0,3.0,464.0
+595,2024-03-30,275,Customer_21,Zaragoza,Glasses,Accessories,3,175,0.2,PayPal,16.0,3.0,436.0
+596,2024-04-18,228,Customer_157,Malaga,Gaming Headset,Gaming,3,797,0.1,PayPal,9.0,1.0,2160.9
+597,2024-04-13,106,Customer_27,Madrid,Mechanical Keyboard,Gaming,3,388,0.1,Bank Transfer,24.0,,1071.6000000000001
+598,2024-10-24,216,Customer_161,Barcelona,Gaming Headset,Gaming,4,96,0.0,Bank Transfer,29.0,3.0,413.0
+599,2024-02-17,102,Customer_116,Malaga,Watch,Accessories,1,708,0.0,Cash,5.0,5.0,713.0
+600,2024-05-30,181,Customer_50,Zaragoza,Sneakers,Clothing,5,326,0.0,Cash,26.0,4.0,1656.0
+601,2024-07-08,146,Customer_105,Barcelona,Vacuum Cleaner,Home,3,280,,PayPal,6.0,3.0,
+602,2024-03-19,177,Customer_121,Bilbao,Pen,Education,4,762,0.2,Cash,,2.0,
+603,2024-11-05,229,Customer_101,Zaragoza,Vacuum Cleaner,Home,5,936,0.2,Card,27.0,3.0,3771.0
+604,2024-09-28,149,Customer_122,Madrid,Gaming Chair,Gaming,4,606,0.2,Bank Transfer,23.0,3.0,1962.2
+605,2024-12-15,233,Customer_81,Malaga,Camera,Electronics,2,512,,Card,6.0,5.0,
+606,2024-07-19,296,Customer_170,Madrid,Book,Education,4,457,0.1,Cash,11.0,5.0,1656.2
+607,2024-09-07,209,Customer_97,Barcelona,Tablet,Electronics,4,351,,Bank Transfer,25.0,5.0,
+608,2024-03-22,126,Customer_171,Valencia,Mouse,Electronics,1,522,0.15,PayPal,6.0,5.0,449.7
+609,2024-03-27,213,Customer_106,Madrid,Headphones,Electronics,2,114,0.15,Card,8.0,2.0,201.79999999999998
+610,2024-03-19,245,Customer_151,Zaragoza,Vacuum Cleaner,Home,5,122,0.2,Bank Transfer,13.0,5.0,501.0
+611,2024-04-15,106,Customer_40,Zaragoza,Controller,Gaming,2,835,0.15,Cash,5.0,2.0,1424.5
+612,2024-12-28,128,Customer_149,Barcelona,Sofa,Home,4,503,0.0,Cash,22.0,2.0,2034.0
+613,2024-07-16,227,,Valencia,Tablet,Electronics,4,307,0.1,Cash,26.0,3.0,1131.2
+614,2024-11-11,198,Customer_62,Zaragoza,Keyboard,Electronics,1,378,0.1,Card,24.0,1.0,364.2
+615,2024-02-11,197,Customer_193,Malaga,Gaming Headset,Gaming,4,135,0.2,Cash,21.0,1.0,453.0
+616,2024-02-25,218,Customer_147,Madrid,Lamp,Home,1,303,0.0,PayPal,17.0,3.0,320.0
+617,2024-07-16,264,Customer_65,Valencia,Coffee Maker,Home,2,902,0.0,Card,22.0,5.0,1826.0
+618,2024-02-23,267,Customer_26,Seville,Hoodie,Clothing,5,537,0.15,Card,29.0,5.0,2311.25
+619,2024-06-29,170,Customer_108,Malaga,Backpack,Accessories,3,282,0.0,Cash,29.0,4.0,875.0
+620,2024-05-04,180,Customer_140,Zaragoza,Gaming Chair,Gaming,4,215,0.1,Cash,4.0,2.0,778.0
+621,2024-02-14,196,Customer_23,Malaga,Headphones,Electronics,1,447,0.2,Cash,28.0,3.0,385.6
+622,2024-04-18,154,Customer_192,Valencia,Calculator,Education,4,36,0.05,Card,3.0,4.0,139.79999999999998
+623,2024-06-02,134,Customer_79,Valencia,Book,Education,2,576,0.05,Bank Transfer,3.0,5.0,1097.3999999999999
+624,2024-11-09,131,Customer_31,Barcelona,Notebook,Education,1,178,0.0,Bank Transfer,25.0,3.0,203.0
+625,2024-03-11,189,,Seville,Laptop,Electronics,5,279,0.15,Card,8.0,2.0,1193.75
+626,2024-11-02,291,Customer_56,Madrid,Mechanical Keyboard,Gaming,1,106,0.05,PayPal,21.0,2.0,121.69999999999999
+627,2024-05-09,226,Customer_36,Barcelona,Gaming Headset,Gaming,4,730,0.1,Bank Transfer,20.0,2.0,2648.0
+628,2024-07-21,173,Customer_25,Bilbao,Calculator,Education,1,224,0.15,PayPal,24.0,2.0,214.4
+629,2024-11-08,229,Customer_96,Madrid,Hoodie,Clothing,1,438,0.0,PayPal,19.0,5.0,457.0
+630,2024-11-01,211,Customer_94,Barcelona,Mechanical Keyboard,Gaming,1,845,0.0,Bank Transfer,19.0,5.0,864.0
+631,2024-12-30,244,Customer_18,Barcelona,Book,Education,2,704,0.2,PayPal,26.0,2.0,1152.4
+632,2024-06-05,231,Customer_82,Valencia,Watch,Accessories,5,91,0.0,PayPal,11.0,1.0,466.0
+633,2024-09-03,118,Customer_90,Seville,Sneakers,Clothing,1,214,0.1,Cash,17.0,4.0,209.6
+634,2024-06-29,230,Customer_194,Madrid,Smartphone,Electronics,2,695,0.15,Cash,19.0,2.0,1200.5
+635,2024-12-28,148,Customer_55,Barcelona,Jacket,Clothing,4,938,0.15,Bank Transfer,19.0,3.0,3208.2
+636,2024-11-05,161,Customer_129,Madrid,Belt,Accessories,5,639,0.15,Card,18.0,5.0,2733.75
+637,2024-05-13,243,Customer_148,Malaga,Vacuum Cleaner,Home,2,209,0.2,Card,9.0,4.0,343.40000000000003
+638,2024-10-27,162,Customer_195,Seville,Gaming Headset,Gaming,2,99,0.0,PayPal,28.0,1.0,226.0
+639,2024-08-05,143,Customer_161,Bilbao,Notebook,Education,3,523,0.15,Cash,19.0,4.0,1352.6499999999999
+640,2024-03-06,186,Customer_79,Bilbao,Controller,Gaming,4,291,0.2,Bank Transfer,18.0,4.0,949.2
+641,2024-02-15,230,Customer_183,Seville,Keyboard,Electronics,4,139,0.15,PayPal,22.0,3.0,494.59999999999997
+642,2024-07-10,199,Customer_22,Barcelona,Desk,Home,3,683,0.15,PayPal,16.0,,1757.6499999999999
+643,2024-06-03,152,Customer_107,Bilbao,Glasses,Accessories,5,60,0.1,PayPal,8.0,4.0,278.0
+644,2024-01-23,280,Customer_37,Madrid,Hoodie,Clothing,3,152,0.1,Bank Transfer,28.0,5.0,438.40000000000003
+645,2024-09-23,265,Customer_72,Barcelona,Hoodie,Clothing,1,163,0.2,PayPal,10.0,5.0,140.4
+646,2024-06-17,109,Customer_122,Madrid,Calculator,Education,2,661,0.15,Card,25.0,2.0,1148.7
+647,2024-12-19,205,Customer_85,Zaragoza,Pants,Clothing,1,789,0.15,Card,12.0,5.0,682.65
+648,2024-11-25,197,Customer_6,,Backpack,Accessories,5,28,0.05,Bank Transfer,14.0,1.0,147.0
+649,2024-05-18,223,Customer_53,Seville,Jacket,Clothing,4,850,0.05,Cash,10.0,2.0,3240.0
+650,2024-01-14,281,Customer_86,Bilbao,Pen,Education,4,486,0.05,PayPal,14.0,5.0,1860.8
+651,2024-10-20,288,Customer_44,Zaragoza,Vacuum Cleaner,Home,4,225,0.0,PayPal,3.0,2.0,903.0
+652,2024-10-20,251,Customer_51,Barcelona,Vacuum Cleaner,Home,2,399,0.0,PayPal,21.0,2.0,819.0
+653,2024-08-07,156,Customer_96,Seville,Pen,Education,5,66,0.0,PayPal,29.0,2.0,359.0
+654,2024-02-01,125,Customer_25,Valencia,Coffee Maker,Home,2,119,0.0,Bank Transfer,22.0,2.0,260.0
+655,2024-07-31,101,,Malaga,Sofa,Home,4,241,0.2,Card,9.0,1.0,780.2
+656,2024-09-02,245,Customer_110,Zaragoza,Notebook,Education,4,812,0.1,PayPal,20.0,5.0,2943.2000000000003
+657,2024-06-25,238,Customer_194,Barcelona,Notebook,Education,4,318,0.05,Cash,25.0,4.0,1233.3999999999999
+658,2024-07-28,193,Customer_19,Barcelona,Watch,Accessories,5,817,0.0,Bank Transfer,6.0,2.0,4091.0
+659,2024-01-18,156,Customer_112,Bilbao,Jacket,Clothing,4,801,0.05,Cash,23.0,,3066.7999999999997
+660,2024-04-13,222,Customer_186,Barcelona,Controller,Gaming,5,348,0.2,Bank Transfer,5.0,2.0,1397.0
+661,2024-09-14,226,Customer_135,Barcelona,Backpack,Accessories,3,117,0.15,Cash,20.0,5.0,318.34999999999997
+662,2024-11-25,151,Customer_77,Madrid,Belt,Accessories,4,338,0.2,Card,15.0,5.0,1096.6000000000001
+663,2024-12-06,297,Customer_65,Seville,Controller,Gaming,2,769,0.15,Bank Transfer,5.0,,1312.3
+664,2024-08-24,267,Customer_151,,Backpack,Accessories,5,430,0.2,PayPal,23.0,5.0,1743.0
+665,2024-10-26,239,Customer_90,Bilbao,Gaming Chair,Gaming,4,625,0.2,PayPal,12.0,1.0,2012.0
+666,2024-06-30,127,Customer_56,Valencia,Headphones,Electronics,1,533,0.2,Card,24.0,4.0,450.40000000000003
+667,2024-03-18,174,Customer_42,Zaragoza,Vacuum Cleaner,Home,2,854,0.05,PayPal,15.0,2.0,1637.6
+668,2024-06-19,220,Customer_143,Zaragoza,Book,Education,1,209,0.2,Bank Transfer,21.0,2.0,188.20000000000002
+669,2024-01-04,194,Customer_146,Seville,Book,Education,3,191,0.1,Card,12.0,4.0,527.7
+670,2024-11-04,245,Customer_171,Valencia,Backpack,Accessories,4,110,0.1,Cash,11.0,5.0,407.0
+671,2024-07-25,127,Customer_170,Seville,Mouse,Electronics,2,114,0.15,PayPal,11.0,5.0,204.79999999999998
+672,2024-12-12,187,Customer_163,Zaragoza,Notebook,Education,2,522,0.05,Cash,19.0,3.0,1010.8
+673,2024-11-19,298,Customer_130,Madrid,Gaming Headset,Gaming,2,570,,PayPal,19.0,3.0,
+674,2024-03-20,284,Customer_111,Bilbao,Gaming Headset,Gaming,3,820,0.05,Bank Transfer,25.0,,2362.0
+675,2024-12-07,213,Customer_124,Madrid,Sneakers,Clothing,4,935,0.15,PayPal,5.0,1.0,3184.0
+676,2024-03-24,250,Customer_156,Bilbao,Pen,Education,4,872,0.15,Card,28.0,5.0,2992.7999999999997
+677,2024-07-24,161,Customer_164,Seville,Smartphone,Electronics,5,342,0.1,PayPal,15.0,2.0,1554.0
+678,2024-03-08,133,Customer_194,Bilbao,Glasses,Accessories,5,309,0.0,Bank Transfer,14.0,5.0,1559.0
+679,2024-01-10,201,Customer_188,Valencia,Lamp,Home,1,982,0.2,Card,,2.0,
+680,2024-09-21,244,Customer_69,Barcelona,Headphones,Electronics,1,752,0.2,Card,23.0,1.0,624.6
+681,2024-11-01,260,Customer_141,Zaragoza,Gaming Headset,Gaming,4,454,0.1,PayPal,21.0,4.0,1655.4
+682,2024-04-17,109,Customer_95,Zaragoza,Keyboard,Electronics,5,564,0.0,Card,6.0,2.0,2826.0
+683,2024-06-30,124,Customer_156,Bilbao,Mouse,Electronics,2,228,0.2,PayPal,18.0,4.0,382.8
+684,2024-08-24,230,Customer_170,Bilbao,Notebook,Education,1,614,0.1,Bank Transfer,3.0,,555.6
+685,2024-02-24,279,Customer_172,Bilbao,Camera,Electronics,3,162,0.2,,8.0,5.0,396.8
+686,2024-12-02,165,Customer_19,Valencia,Pen,Education,3,382,0.2,PayPal,19.0,1.0,935.8000000000001
+687,2024-01-17,126,Customer_175,Barcelona,Gaming Headset,Gaming,2,51,0.1,Bank Transfer,22.0,1.0,113.8
+688,2024-09-02,298,Customer_81,Malaga,Mechanical Keyboard,Gaming,3,538,0.2,PayPal,,2.0,
+689,2024-07-14,150,Customer_152,Zaragoza,Pen,Education,1,718,0.15,Card,6.0,5.0,616.3
+690,2024-10-12,187,Customer_99,Malaga,Lamp,Home,1,732,0.15,Card,20.0,1.0,642.1999999999999
+691,2024-08-01,126,Customer_109,Seville,Mouse,Electronics,4,274,0.15,PayPal,26.0,4.0,957.6
+692,2024-11-10,195,Customer_190,Malaga,Monitor,Electronics,1,118,0.0,PayPal,12.0,3.0,130.0
+693,2024-03-22,271,Customer_72,Zaragoza,Controller,Gaming,3,741,0.05,Bank Transfer,29.0,1.0,2140.85
+694,2024-07-19,299,Customer_179,,Controller,Gaming,4,411,0.15,Cash,8.0,3.0,1405.3999999999999
+695,2024-07-22,293,Customer_150,Malaga,Notebook,Education,4,167,0.15,Bank Transfer,9.0,4.0,576.8
+696,2024-12-16,239,Customer_106,Bilbao,Watch,Accessories,4,472,0.0,PayPal,3.0,1.0,1891.0
+697,2024-04-17,221,Customer_17,Seville,Lamp,Home,4,917,0.05,Bank Transfer,4.0,2.0,3488.6
+698,2024-07-16,144,Customer_58,Valencia,Gaming Chair,Gaming,3,261,0.1,Cash,25.0,2.0,729.7
+699,2024-08-01,185,Customer_74,Valencia,Desk,Home,2,366,0.05,Bank Transfer,5.0,3.0,700.4
+700,2024-11-17,103,Customer_138,Malaga,Pen,Education,5,697,0.0,PayPal,9.0,5.0,3494.0
+701,2024-07-23,120,Customer_24,Zaragoza,Headphones,Electronics,3,334,0.05,PayPal,11.0,3.0,962.9
+702,2024-02-25,207,Customer_40,Bilbao,Pants,Clothing,3,333,0.0,PayPal,7.0,3.0,1006.0
+703,2024-12-20,180,Customer_2,Madrid,Controller,Gaming,5,676,0.0,Card,6.0,1.0,3386.0
+704,2024-01-22,210,Customer_107,Malaga,Backpack,Accessories,4,357,0.1,Bank Transfer,29.0,2.0,1314.2
+705,2024-10-23,156,Customer_181,Bilbao,Sneakers,Clothing,2,405,0.2,PayPal,22.0,5.0,670.0
+706,2024-02-04,102,Customer_120,Bilbao,Pen,Education,2,362,0.0,Cash,10.0,5.0,734.0
+707,2024-07-18,130,Customer_75,Bilbao,Hoodie,Clothing,2,883,0.15,Bank Transfer,4.0,3.0,1505.1
+708,2024-07-17,138,Customer_145,Bilbao,Notebook,Education,1,456,0.15,Bank Transfer,27.0,2.0,414.59999999999997
+709,2024-03-29,178,Customer_113,Bilbao,Gaming Chair,Gaming,3,759,0.05,,24.0,4.0,2187.15
+710,2024-09-30,265,Customer_118,Bilbao,Book,Education,4,298,0.05,,17.0,5.0,1149.3999999999999
+711,2024-03-22,186,Customer_16,Zaragoza,Gaming Headset,Gaming,2,600,0.05,Cash,29.0,4.0,1169.0
+712,2024-11-20,218,Customer_92,Bilbao,T-Shirt,Clothing,4,523,0.2,Bank Transfer,11.0,3.0,1684.6000000000001
+713,2024-05-07,106,Customer_170,Malaga,Pen,Education,5,868,0.05,Card,15.0,3.0,4138.0
+714,2024-02-17,194,Customer_147,Madrid,Hoodie,Clothing,4,747,0.2,PayPal,17.0,2.0,2407.4
+715,2024-01-11,196,Customer_102,Barcelona,Notebook,Education,5,188,0.15,Bank Transfer,5.0,5.0,804.0
+716,2024-04-20,181,Customer_123,Madrid,Jacket,Clothing,5,560,0.05,Bank Transfer,29.0,4.0,2689.0
+717,2024-03-24,294,Customer_191,Valencia,Pants,Clothing,4,624,0.0,Cash,27.0,3.0,2523.0
+718,2024-09-14,261,Customer_188,Zaragoza,Vacuum Cleaner,Home,4,518,0.05,Card,7.0,1.0,1975.3999999999999
+719,2024-08-05,288,Customer_90,Zaragoza,Lamp,Home,4,685,0.2,Bank Transfer,19.0,1.0,2211.0
+720,2024-05-23,264,Customer_3,Seville,Backpack,Accessories,5,775,0.1,Bank Transfer,18.0,,3505.5
+721,2024-06-14,189,Customer_186,Zaragoza,Pen,Education,3,158,0.05,Bank Transfer,24.0,3.0,474.29999999999995
+722,2024-07-18,214,Customer_191,Bilbao,Controller,Gaming,1,916,0.0,PayPal,23.0,5.0,939.0
+723,2024-09-21,114,Customer_94,Barcelona,Belt,Accessories,2,311,0.05,Cash,27.0,5.0,617.9
+724,2024-12-07,170,Customer_151,Madrid,Notebook,Education,4,93,0.2,PayPal,24.0,5.0,321.6
+725,2024-03-13,190,Customer_90,Bilbao,Pen,Education,4,441,0.2,Bank Transfer,3.0,1.0,1414.2
+726,2024-05-14,141,Customer_164,Madrid,Tablet,Electronics,4,229,0.2,Bank Transfer,7.0,2.0,739.8000000000001
+727,2024-05-08,186,Customer_74,Barcelona,Vacuum Cleaner,Home,2,546,0.0,PayPal,23.0,3.0,1115.0
+728,2024-03-06,157,Customer_82,Malaga,Keyboard,Electronics,5,76,0.2,Cash,28.0,5.0,332.0
+729,2024-07-27,228,Customer_117,Seville,Backpack,Accessories,5,413,0.15,Card,3.0,1.0,1758.25
+730,2024-10-27,253,Customer_77,Madrid,Gaming Chair,Gaming,3,55,0.1,PayPal,26.0,4.0,174.5
+731,2024-07-25,243,Customer_15,Madrid,Coffee Maker,Home,4,493,0.1,Cash,19.0,,1793.8
+732,2024-03-15,202,Customer_41,Barcelona,Jacket,Clothing,2,124,0.15,Cash,13.0,5.0,223.79999999999998
+733,2024-12-22,275,Customer_79,Barcelona,Pants,Clothing,4,16,0.0,Card,28.0,1.0,92.0
+734,2024-07-06,155,Customer_35,Zaragoza,Belt,Accessories,2,638,0.15,Cash,15.0,1.0,1099.6
+735,2024-11-20,227,Customer_51,Zaragoza,Watch,Accessories,1,601,0.05,PayPal,21.0,1.0,591.9499999999999
+736,2024-03-08,135,Customer_180,Bilbao,Hoodie,Clothing,4,366,0.2,Cash,,4.0,
+737,2024-10-26,202,Customer_47,Malaga,Sofa,Home,2,543,0.05,Card,23.0,4.0,1054.7
+738,2024-02-18,200,Customer_2,Seville,Controller,Gaming,5,794,0.15,PayPal,21.0,1.0,3395.5
+739,2024-01-02,140,Customer_123,Bilbao,Controller,Gaming,3,874,0.1,Cash,28.0,2.0,2387.8
+740,2024-12-02,205,Customer_32,Barcelona,Belt,Accessories,5,400,0.15,Bank Transfer,5.0,5.0,1705.0
+741,2024-04-09,245,Customer_9,Zaragoza,Monitor,Electronics,5,371,0.0,Card,19.0,,1874.0
+742,2024-06-05,178,Customer_93,Seville,Book,Education,2,471,0.0,Cash,17.0,2.0,959.0
+743,2024-04-23,161,Customer_106,Zaragoza,Sofa,Home,1,181,0.1,,16.0,3.0,178.9
+744,2024-11-08,295,Customer_119,Zaragoza,Lamp,Home,2,264,0.15,Card,28.0,1.0,476.8
+745,2024-03-09,258,Customer_45,Madrid,Belt,Accessories,5,529,0.15,Cash,4.0,4.0,2252.25
+746,2024-05-10,284,Customer_30,Madrid,Keyboard,Electronics,3,551,0.05,Cash,14.0,,1584.35
+747,2024-05-20,143,Customer_163,Malaga,Vacuum Cleaner,Home,3,439,0.15,Bank Transfer,27.0,3.0,1146.45
+748,2024-02-16,229,Customer_96,Barcelona,Smartphone,Electronics,5,767,0.0,,14.0,4.0,3849.0
+749,2024-06-10,129,Customer_71,Malaga,Gaming Chair,Gaming,2,115,,Cash,12.0,3.0,
+750,2024-05-05,251,Customer_53,Zaragoza,Gaming Headset,Gaming,3,406,0.1,Bank Transfer,28.0,1.0,1124.2
+751,2024-01-11,202,Customer_98,Barcelona,Backpack,Accessories,1,819,0.15,,19.0,4.0,715.15
+752,2024-07-05,213,Customer_125,Seville,Pen,Education,4,567,0.15,Cash,,5.0,
+753,2024-10-01,104,Customer_75,Malaga,Sofa,Home,1,124,0.15,PayPal,10.0,1.0,115.39999999999999
+754,2024-06-15,287,Customer_169,Madrid,Pants,Clothing,2,36,,Bank Transfer,20.0,2.0,
+755,2024-04-15,216,Customer_197,Madrid,Calculator,Education,1,376,0.05,Cash,14.0,5.0,371.2
+756,2024-08-22,117,Customer_117,Zaragoza,Notebook,Education,5,421,0.0,Cash,13.0,1.0,2118.0
+757,2024-05-13,145,,Zaragoza,Calculator,Education,1,675,0.0,Cash,19.0,2.0,694.0
+758,2024-09-03,289,Customer_157,Barcelona,Coffee Maker,Home,1,81,0.15,Cash,12.0,,80.85
+759,2024-05-30,275,Customer_199,Barcelona,Controller,Gaming,2,944,0.15,Card,5.0,3.0,1609.8
+760,2024-01-09,178,Customer_52,Barcelona,Book,Education,1,403,0.2,Card,25.0,3.0,347.40000000000003
+761,2024-04-29,286,Customer_70,Malaga,Notebook,Education,3,195,0.05,PayPal,,3.0,
+762,2024-05-12,166,Customer_139,Madrid,Tablet,Electronics,3,219,0.0,Cash,22.0,4.0,679.0
+763,2024-11-28,140,Customer_130,Bilbao,Watch,Accessories,1,100,0.15,Card,20.0,4.0,105.0
+764,2024-05-22,159,Customer_95,Barcelona,Sneakers,Clothing,3,512,0.05,,16.0,5.0,1475.1999999999998
+765,2024-06-14,130,Customer_115,Barcelona,T-Shirt,Clothing,1,201,0.1,Card,4.0,2.0,184.9
+766,2024-12-11,245,Customer_137,Zaragoza,T-Shirt,Clothing,1,313,0.0,Bank Transfer,23.0,3.0,336.0
+767,2024-07-16,143,Customer_100,Seville,Book,Education,1,414,0.1,Card,12.0,3.0,384.6
+768,2024-03-16,293,Customer_46,Zaragoza,Mouse,Electronics,3,689,0.05,Bank Transfer,22.0,3.0,1985.6499999999999
+769,2024-12-12,293,Customer_159,Madrid,Gaming Chair,Gaming,1,94,0.1,Bank Transfer,7.0,3.0,91.60000000000001
+770,2024-05-09,204,Customer_27,Valencia,Controller,Gaming,5,124,0.15,Cash,13.0,1.0,540.0
+771,2024-12-14,119,Customer_61,Zaragoza,Book,Education,2,398,0.15,PayPal,15.0,,691.6
+772,2024-11-18,100,Customer_51,Bilbao,Sofa,Home,2,642,0.05,Card,8.0,1.0,1227.8
+773,2024-04-03,104,Customer_22,Malaga,Sneakers,Clothing,1,834,0.1,Card,5.0,4.0,755.6
+774,2024-04-13,260,Customer_200,Barcelona,Mouse,Electronics,3,901,0.2,PayPal,,5.0,
+775,2024-02-08,188,Customer_174,Zaragoza,Belt,Accessories,2,893,0.15,PayPal,15.0,,1533.1
+776,2024-01-15,135,,Bilbao,Watch,Accessories,2,480,0.05,Cash,15.0,4.0,927.0
+777,2024-03-30,296,Customer_60,Malaga,Smartphone,Electronics,2,314,0.05,PayPal,9.0,4.0,605.6
+778,2024-10-15,252,Customer_21,Madrid,T-Shirt,Clothing,2,550,0.2,Bank Transfer,16.0,1.0,896.0
+779,2024-06-29,202,Customer_184,Bilbao,Tablet,Electronics,1,195,0.2,Cash,,3.0,
+780,2024-07-07,281,,Valencia,Controller,Gaming,1,752,0.05,Bank Transfer,11.0,1.0,725.4
+781,2024-11-25,187,Customer_85,Valencia,Gaming Headset,Gaming,5,555,0.15,Bank Transfer,27.0,4.0,2385.75
+782,2024-01-16,267,Customer_12,Valencia,Chair,Home,5,231,0.0,Card,18.0,3.0,1173.0
+783,2024-06-01,165,Customer_137,Seville,Notebook,Education,3,237,0.0,Card,,3.0,
+784,2024-04-10,297,Customer_45,Barcelona,Notebook,Education,3,989,0.0,Bank Transfer,25.0,1.0,2992.0
+785,2024-01-31,158,Customer_29,Barcelona,Notebook,Education,1,919,0.05,PayPal,24.0,2.0,897.05
+786,2024-07-09,190,Customer_25,Valencia,Keyboard,Electronics,4,777,0.05,PayPal,18.0,5.0,2970.6
+787,2024-08-14,163,Customer_72,Seville,Backpack,Accessories,2,46,0.05,Cash,11.0,4.0,98.39999999999999
+788,2024-09-23,130,Customer_177,Malaga,Vacuum Cleaner,Home,3,935,0.2,PayPal,,3.0,
+789,2024-01-29,213,Customer_107,Barcelona,Gaming Headset,Gaming,3,405,0.1,PayPal,7.0,5.0,1100.5
+790,2024-03-30,214,Customer_75,Seville,Desk,Home,4,397,0.05,PayPal,8.0,3.0,1516.6
+791,2024-04-27,236,Customer_139,Malaga,Coffee Maker,Home,5,148,0.2,PayPal,20.0,2.0,612.0
+792,2024-01-21,237,Customer_171,Malaga,Glasses,Accessories,5,944,0.15,Bank Transfer,13.0,1.0,4025.0
+793,2024-03-09,103,Customer_78,Madrid,Gaming Chair,Gaming,4,381,0.15,Card,20.0,5.0,1315.3999999999999
+794,2024-08-30,180,Customer_43,Malaga,Pants,Clothing,5,670,0.05,Cash,20.0,1.0,3202.5
+795,2024-11-17,101,Customer_143,Malaga,Controller,Gaming,3,405,0.15,Card,14.0,5.0,1046.75
+796,2024-12-09,105,Customer_27,Barcelona,Camera,Electronics,4,663,0.15,PayPal,19.0,3.0,2273.2
+797,2024-09-30,143,Customer_76,Madrid,Pen,Education,2,689,0.1,Bank Transfer,24.0,1.0,1264.2
+798,2024-08-21,262,Customer_116,Bilbao,Belt,Accessories,4,720,0.2,Cash,4.0,3.0,2308.0
+799,2024-04-27,152,Customer_200,Seville,Glasses,Accessories,2,215,0.05,Bank Transfer,26.0,2.0,434.5
+800,2024-10-19,106,Customer_127,Seville,Watch,Accessories,1,314,0.05,Bank Transfer,10.0,2.0,308.3
+801,2024-12-29,211,Customer_153,Malaga,Gaming Headset,Gaming,4,520,0.2,Cash,20.0,4.0,1684.0
+802,2024-03-23,223,Customer_139,Valencia,Watch,Accessories,3,885,,Bank Transfer,28.0,4.0,
+803,2024-10-30,214,Customer_41,Bilbao,Calculator,Education,2,883,0.1,Cash,28.0,1.0,1617.4
+804,2024-04-13,173,Customer_191,Seville,Headphones,Electronics,4,802,0.1,Bank Transfer,9.0,3.0,2896.2000000000003
+805,2024-12-04,129,Customer_22,Valencia,Sneakers,Clothing,5,644,0.0,Card,18.0,,3238.0
+806,2024-09-07,267,Customer_123,Zaragoza,Smartphone,Electronics,3,441,0.05,Cash,14.0,3.0,1270.85
+807,2024-08-23,282,Customer_200,Bilbao,Mouse,Electronics,2,358,0.0,Cash,12.0,,728.0
+808,2024-09-13,132,Customer_40,Bilbao,Watch,Accessories,4,136,0.2,Card,21.0,3.0,456.20000000000005
+809,2024-08-29,298,Customer_181,Zaragoza,Mechanical Keyboard,Gaming,1,307,0.05,PayPal,11.0,3.0,302.65
+810,2024-06-24,107,Customer_39,Valencia,Sofa,Home,3,773,0.05,Bank Transfer,,3.0,
+811,2024-12-17,178,Customer_127,,Keyboard,Electronics,5,228,0.15,Card,10.0,2.0,979.0
+812,2024-07-23,248,Customer_186,Bilbao,Mechanical Keyboard,Gaming,5,18,0.0,Card,19.0,5.0,109.0
+813,2024-11-08,145,Customer_136,Barcelona,Vacuum Cleaner,Home,3,130,0.2,Card,3.0,4.0,315.0
+814,2024-06-25,276,Customer_11,Zaragoza,Laptop,Electronics,3,916,0.15,Cash,12.0,1.0,2347.7999999999997
+815,2024-09-09,129,Customer_12,Valencia,Glasses,Accessories,5,227,0.0,Card,26.0,4.0,1161.0
+816,2024-11-26,283,Customer_58,Bilbao,Glasses,Accessories,3,864,0.15,PayPal,22.0,5.0,2225.2
+817,2024-08-19,197,Customer_77,Malaga,Sneakers,Clothing,3,576,0.05,Bank Transfer,18.0,2.0,1659.6
+818,2024-04-23,127,Customer_188,Valencia,Watch,Accessories,4,666,0.05,Bank Transfer,15.0,5.0,2545.7999999999997
+819,2024-06-01,176,Customer_85,Bilbao,Headphones,Electronics,2,149,0.2,Bank Transfer,11.0,,249.4
+820,2024-10-25,188,Customer_115,Valencia,Pen,Education,2,372,0.2,,15.0,4.0,610.2
+821,2024-04-28,185,Customer_126,Madrid,Mechanical Keyboard,Gaming,3,71,0.2,PayPal,9.0,5.0,179.4
+822,2024-08-27,235,Customer_151,Seville,Jacket,Clothing,1,819,0.15,Cash,18.0,3.0,714.15
+823,2024-01-16,244,Customer_19,Zaragoza,Book,Education,3,263,0.2,,20.0,4.0,651.2
+824,2024-11-27,244,Customer_79,Madrid,Book,Education,1,621,0.05,Bank Transfer,14.0,4.0,603.9499999999999
+825,2024-08-23,270,Customer_116,Valencia,Desk,Home,1,112,0.05,Cash,17.0,2.0,123.39999999999999
+826,2024-04-05,225,Customer_90,Seville,Mechanical Keyboard,Gaming,1,327,0.2,Cash,20.0,1.0,281.6
+827,2024-05-12,122,Customer_137,Barcelona,T-Shirt,Clothing,1,853,0.2,Bank Transfer,8.0,,690.4000000000001
+828,2024-06-26,261,Customer_75,Zaragoza,Pen,Education,3,797,0.1,PayPal,16.0,5.0,2167.9
+829,2024-04-22,161,Customer_23,Zaragoza,Mouse,Electronics,3,63,0.15,PayPal,4.0,2.0,164.65
+830,2024-04-22,143,Customer_128,Seville,Gaming Chair,Gaming,5,652,0.1,Cash,8.0,4.0,2942.0
+831,2024-04-17,286,Customer_62,Valencia,Tablet,Electronics,2,876,0.15,Card,20.0,5.0,1509.2
+832,2024-12-22,244,Customer_104,Zaragoza,Glasses,Accessories,2,276,0.1,PayPal,11.0,2.0,507.8
+833,2024-11-15,182,Customer_47,Zaragoza,Pen,Education,3,332,0.05,PayPal,23.0,3.0,969.1999999999999
+834,2024-08-24,237,Customer_71,Zaragoza,Desk,Home,3,304,0.0,,19.0,4.0,931.0
+835,2024-05-06,192,Customer_94,Malaga,Laptop,Electronics,4,798,0.2,Card,22.0,1.0,2575.6000000000004
+836,2024-08-07,284,Customer_141,Malaga,Coffee Maker,Home,1,21,,,6.0,4.0,
+837,2024-06-07,227,Customer_190,Bilbao,Chair,Home,1,405,0.05,Bank Transfer,9.0,3.0,393.75
+838,2024-07-12,115,Customer_167,Bilbao,Sofa,Home,3,555,0.15,Card,13.0,5.0,1428.25
+839,2024-08-16,293,Customer_41,Zaragoza,Monitor,Electronics,4,645,0.1,Bank Transfer,9.0,5.0,2331.0
+840,2024-11-21,206,Customer_157,Valencia,Gaming Chair,Gaming,2,592,0.0,Bank Transfer,9.0,3.0,1193.0
+841,2024-03-01,191,Customer_30,Malaga,Coffee Maker,Home,4,707,0.0,Card,27.0,5.0,2855.0
+842,2024-05-18,292,Customer_77,Bilbao,Laptop,Electronics,1,636,0.05,PayPal,12.0,4.0,616.1999999999999
+843,2024-12-31,192,Customer_164,Bilbao,Headphones,Electronics,3,475,,Cash,16.0,,
+844,2024-09-16,263,Customer_6,Seville,Book,Education,5,162,0.05,Card,25.0,5.0,794.5
+845,2024-06-09,113,Customer_56,Seville,Notebook,Education,5,610,0.05,Card,25.0,4.0,2922.5
+846,2024-10-01,196,Customer_66,Malaga,Notebook,Education,4,422,0.15,Cash,10.0,3.0,1444.8
+847,2024-10-15,232,,Valencia,Backpack,Accessories,2,671,,Card,29.0,5.0,
+848,2024-02-17,290,Customer_12,Seville,Mechanical Keyboard,Gaming,3,760,0.1,PayPal,19.0,,2071.0
+849,2024-12-08,183,Customer_192,Valencia,Calculator,Education,1,817,0.0,Card,23.0,,840.0
+850,2024-08-03,142,Customer_119,Malaga,Smartphone,Electronics,2,339,0.1,Bank Transfer,8.0,4.0,618.2
+851,2024-01-22,204,Customer_88,Madrid,Sofa,Home,5,814,0.0,Card,8.0,2.0,4078.0
+852,2024-11-11,145,Customer_36,Barcelona,Coffee Maker,Home,5,975,0.1,PayPal,12.0,1.0,4399.5
+853,2024-10-18,151,Customer_31,Madrid,Gaming Headset,Gaming,4,179,0.05,Card,9.0,3.0,689.1999999999999
+854,2024-09-22,287,Customer_130,Zaragoza,Sofa,Home,2,193,0.0,Bank Transfer,25.0,5.0,411.0
+855,2024-04-25,191,Customer_138,Zaragoza,Pants,Clothing,3,65,0.1,Bank Transfer,17.0,,192.5
+856,2024-04-14,187,Customer_2,Seville,Smartphone,Electronics,2,80,0.05,Cash,20.0,4.0,172.0
+857,2024-09-13,229,Customer_148,Bilbao,T-Shirt,Clothing,2,142,0.1,Bank Transfer,3.0,2.0,258.6
+858,2024-03-22,228,Customer_30,Zaragoza,Pen,Education,4,904,0.15,Card,24.0,4.0,3097.6
+859,2024-07-26,123,Customer_152,Zaragoza,Mechanical Keyboard,Gaming,5,724,,Cash,25.0,5.0,
+860,2024-10-25,128,Customer_165,Madrid,Vacuum Cleaner,Home,1,506,0.1,Cash,21.0,3.0,476.40000000000003
+861,2024-05-17,286,Customer_142,Seville,Gaming Headset,Gaming,2,933,0.2,Bank Transfer,13.0,3.0,1505.8000000000002
+862,2024-02-25,221,Customer_106,Barcelona,Vacuum Cleaner,Home,2,425,0.05,Card,21.0,1.0,828.5
+863,2024-04-19,148,,Madrid,Mechanical Keyboard,Gaming,4,100,0.0,PayPal,24.0,2.0,424.0
+864,2024-04-14,249,Customer_146,Seville,Calculator,Education,4,901,0.2,Cash,6.0,1.0,2889.2000000000003
+865,2024-02-06,264,Customer_125,Madrid,Jacket,Clothing,3,57,0.2,PayPal,18.0,1.0,154.8
+866,2024-07-06,181,Customer_107,Madrid,Vacuum Cleaner,Home,5,390,0.0,Cash,4.0,4.0,1954.0
+867,2024-09-09,187,Customer_194,Madrid,Watch,Accessories,4,598,0.0,Cash,15.0,2.0,2407.0
+868,2024-11-16,141,Customer_85,Madrid,Jacket,Clothing,4,556,0.0,PayPal,9.0,5.0,2233.0
+869,2024-08-02,170,Customer_56,Malaga,Jacket,Clothing,5,626,0.05,PayPal,24.0,1.0,2997.5
+870,2024-10-31,150,Customer_188,Zaragoza,Tablet,Electronics,1,911,0.05,Card,11.0,4.0,876.4499999999999
+871,2024-11-30,107,Customer_154,Seville,Sofa,Home,5,451,0.15,PayPal,6.0,,1922.75
+872,2024-04-13,269,Customer_101,Bilbao,Pen,Education,4,455,0.15,Bank Transfer,18.0,3.0,1565.0
+873,2024-03-05,114,Customer_132,Seville,Lamp,Home,2,688,0.05,Card,3.0,5.0,1310.2
+874,2024-12-19,160,Customer_10,Zaragoza,Backpack,Accessories,1,555,0.15,PayPal,16.0,1.0,487.75
+875,2024-04-16,244,Customer_113,Barcelona,Monitor,Electronics,1,142,0.0,Card,25.0,5.0,167.0
+876,2024-01-10,107,Customer_149,Bilbao,Gaming Headset,Gaming,4,819,,Bank Transfer,29.0,,
+877,2024-05-09,136,Customer_129,,Chair,Home,1,980,,PayPal,18.0,1.0,
+878,2024-10-16,142,Customer_74,Zaragoza,Controller,Gaming,1,396,0.0,Cash,24.0,4.0,420.0
+879,2024-01-01,171,Customer_176,Barcelona,Controller,Gaming,2,359,0.05,Card,12.0,4.0,694.1
+880,2024-06-14,222,Customer_139,Bilbao,Pen,Education,2,567,0.2,Bank Transfer,20.0,3.0,927.2
+881,2024-12-19,253,Customer_158,Madrid,Belt,Accessories,5,859,0.0,Cash,20.0,2.0,4315.0
+882,2024-03-30,210,Customer_112,Malaga,T-Shirt,Clothing,4,454,0.2,Card,8.0,4.0,1460.8000000000002
+883,2024-04-13,174,Customer_128,Malaga,Hoodie,Clothing,3,762,0.2,Cash,13.0,,1841.8000000000002
+884,2024-01-23,146,Customer_13,Madrid,Gaming Chair,Gaming,3,168,0.05,Cash,12.0,1.0,490.79999999999995
+885,2024-10-13,184,Customer_160,Zaragoza,Sofa,Home,4,598,0.1,Cash,11.0,5.0,2163.8
+886,2024-07-11,173,Customer_183,Seville,Jacket,Clothing,2,239,0.05,Bank Transfer,7.0,1.0,461.09999999999997
+887,2024-06-11,293,Customer_75,Bilbao,Controller,Gaming,3,279,0.15,Card,15.0,1.0,726.4499999999999
+888,2024-04-13,269,Customer_186,Barcelona,Hoodie,Clothing,2,29,0.05,Cash,19.0,2.0,74.1
+889,2024-08-23,185,Customer_145,Zaragoza,Mouse,Electronics,5,28,0.15,Bank Transfer,10.0,3.0,129.0
+890,2024-10-17,152,Customer_175,Zaragoza,Keyboard,Electronics,5,981,0.2,Bank Transfer,13.0,4.0,3937.0
+891,2024-02-17,190,Customer_180,Seville,Belt,Accessories,4,676,0.15,PayPal,10.0,,2308.4
+892,2024-11-24,176,Customer_48,Barcelona,Glasses,Accessories,5,390,0.0,Cash,,4.0,
+893,2024-03-17,176,Customer_186,Seville,Chair,Home,4,835,0.1,Card,26.0,3.0,3032.0
+894,2024-03-24,242,Customer_96,Madrid,Lamp,Home,5,579,0.0,Card,3.0,5.0,2898.0
+895,2024-07-27,142,Customer_8,Seville,Controller,Gaming,5,967,0.1,Bank Transfer,,2.0,
+896,2024-03-03,289,Customer_49,Valencia,Pen,Education,4,25,0.1,Cash,23.0,1.0,113.0
+897,2024-10-27,161,Customer_199,Malaga,Keyboard,Electronics,3,341,0.05,PayPal,25.0,1.0,996.8499999999999
+898,2024-08-10,289,Customer_52,Zaragoza,Vacuum Cleaner,Home,1,255,0.15,PayPal,13.0,5.0,229.75
+899,2024-02-15,172,Customer_98,Madrid,Tablet,Electronics,2,671,0.15,Bank Transfer,3.0,1.0,1143.7
+900,2024-09-27,292,,Valencia,Calculator,Education,5,866,0.2,Cash,22.0,5.0,3486.0
+901,2024-01-10,148,Customer_111,Madrid,Controller,Gaming,4,731,0.0,Bank Transfer,20.0,3.0,2944.0
+902,2024-02-26,219,Customer_93,Malaga,Tablet,Electronics,3,634,0.2,Bank Transfer,9.0,3.0,1530.6000000000001
+903,2024-11-24,221,Customer_41,Malaga,Calculator,Education,4,167,0.15,Cash,7.0,,574.8
+904,2024-11-02,163,Customer_52,Madrid,Coffee Maker,Home,5,409,0.0,Cash,15.0,4.0,2060.0
+905,2024-06-16,154,Customer_109,Malaga,Watch,Accessories,2,200,0.1,Bank Transfer,11.0,5.0,371.0
+906,2024-01-10,199,Customer_148,Zaragoza,Backpack,Accessories,4,426,0.15,Card,21.0,1.0,1469.3999999999999
+907,2024-03-03,183,Customer_25,Seville,Pen,Education,3,661,0.05,Card,14.0,5.0,1897.85
+908,2024-04-25,195,Customer_177,Zaragoza,Tablet,Electronics,1,135,0.05,Card,27.0,3.0,155.25
+909,2024-05-26,122,Customer_9,Zaragoza,Laptop,Electronics,3,849,0.2,Cash,7.0,1.0,2044.6000000000001
+910,2024-12-10,243,Customer_90,Malaga,Sofa,Home,2,23,0.0,PayPal,28.0,2.0,74.0
+911,2024-03-14,198,Customer_72,Seville,Gaming Chair,Gaming,3,81,0.05,Bank Transfer,4.0,3.0,234.85
+912,2024-03-03,212,Customer_90,Madrid,Backpack,Accessories,5,371,0.2,Bank Transfer,3.0,4.0,1487.0
+913,2024-03-28,110,Customer_187,Zaragoza,Glasses,Accessories,5,203,0.15,Bank Transfer,21.0,5.0,883.75
+914,2024-03-05,116,Customer_95,Seville,Sofa,Home,3,965,0.0,Cash,22.0,4.0,2917.0
+915,2024-02-22,271,Customer_119,Barcelona,Notebook,Education,5,219,0.0,Cash,8.0,4.0,1103.0
+916,2024-10-21,255,Customer_158,Bilbao,Glasses,Accessories,2,114,0.05,Bank Transfer,12.0,5.0,228.6
+917,2024-02-25,175,Customer_68,Malaga,T-Shirt,Clothing,3,472,0.2,Card,22.0,5.0,1154.8
+918,2024-08-05,260,Customer_16,Zaragoza,Chair,Home,4,800,0.2,Card,10.0,4.0,2570.0
+919,2024-03-30,171,Customer_70,Zaragoza,Keyboard,Electronics,2,884,0.05,Bank Transfer,9.0,2.0,1688.6
+920,2024-09-25,285,Customer_131,Valencia,Controller,Gaming,3,322,0.2,Card,11.0,1.0,783.8000000000001
+921,2024-12-18,131,Customer_180,Valencia,Pen,Education,4,811,0.0,Card,5.0,5.0,3249.0
+922,2024-04-16,225,Customer_15,Zaragoza,Glasses,Accessories,5,127,0.05,PayPal,17.0,3.0,620.25
+923,2024-05-04,278,Customer_73,Valencia,Monitor,Electronics,4,875,0.05,Card,20.0,4.0,3345.0
+924,2024-03-16,150,Customer_19,Bilbao,Sneakers,Clothing,2,865,0.2,Bank Transfer,15.0,3.0,1399.0
+925,2024-12-21,256,Customer_17,Seville,Coffee Maker,Home,2,694,0.15,,16.0,,1195.8
+926,2024-11-18,210,Customer_2,Madrid,Book,Education,3,358,0.15,Card,12.0,1.0,924.9
+927,2024-05-25,281,Customer_1,Bilbao,Keyboard,Electronics,2,721,0.1,PayPal,29.0,1.0,1326.8
+928,2024-12-04,155,Customer_175,Barcelona,Sneakers,Clothing,1,686,0.1,Bank Transfer,17.0,2.0,634.4
+929,2024-10-13,279,Customer_23,Bilbao,Vacuum Cleaner,Home,1,178,0.1,PayPal,7.0,3.0,167.20000000000002
+930,2024-11-08,116,Customer_71,Valencia,Controller,Gaming,1,877,0.1,Bank Transfer,13.0,,802.3000000000001
+931,2024-12-07,191,Customer_24,Bilbao,Mouse,Electronics,5,916,0.15,Card,15.0,2.0,3908.0
+932,2024-12-14,202,Customer_124,Barcelona,Desk,Home,1,55,0.05,Card,13.0,1.0,65.25
+933,2024-08-04,242,Customer_2,Zaragoza,Sneakers,Clothing,4,770,0.1,PayPal,24.0,2.0,2796.0
+934,2024-03-05,219,Customer_4,Bilbao,Backpack,Accessories,3,174,0.1,Card,9.0,2.0,478.8
+935,2024-03-02,180,Customer_164,Malaga,Tablet,Electronics,2,887,0.1,Cash,12.0,3.0,1608.6000000000001
+936,2024-04-27,297,Customer_56,Malaga,Book,Education,1,148,0.1,Cash,8.0,,141.20000000000002
+937,2024-11-20,285,Customer_36,Barcelona,Calculator,Education,3,891,0.15,PayPal,16.0,2.0,2288.0499999999997
+938,2024-03-05,132,Customer_38,Madrid,Lamp,Home,2,858,0.2,Cash,15.0,1.0,1387.8000000000002
+939,2024-02-17,171,Customer_177,Malaga,Calculator,Education,4,426,0.2,PayPal,11.0,1.0,1374.2
+940,2024-09-13,259,Customer_131,Madrid,Headphones,Electronics,5,737,0.0,Bank Transfer,3.0,1.0,3688.0
+941,2024-12-31,263,Customer_61,Madrid,Glasses,Accessories,5,443,0.05,Card,,1.0,
+942,2024-02-19,295,Customer_178,Bilbao,Belt,Accessories,4,443,0.1,Cash,,1.0,
+943,2024-07-10,217,Customer_80,Zaragoza,Sofa,Home,3,256,0.15,Cash,8.0,5.0,660.8
+944,2024-03-01,114,Customer_94,Valencia,Camera,Electronics,1,735,0.15,Bank Transfer,19.0,1.0,643.75
+945,2024-08-24,280,Customer_61,Zaragoza,Controller,Gaming,5,707,0.1,Card,,1.0,
+946,2024-10-18,281,Customer_54,Malaga,Desk,Home,3,829,0.0,Bank Transfer,13.0,4.0,2500.0
+947,2024-02-12,211,Customer_115,Valencia,Monitor,Electronics,3,935,0.1,Card,11.0,5.0,2535.5
+948,2024-08-15,246,Customer_122,Madrid,Gaming Chair,Gaming,3,653,0.2,Card,28.0,1.0,1595.2
+949,2024-12-21,270,Customer_165,Barcelona,Vacuum Cleaner,Home,2,72,0.15,Card,3.0,4.0,125.39999999999999
+950,2024-01-02,205,Customer_108,Valencia,Gaming Chair,Gaming,5,658,0.2,Cash,13.0,5.0,2645.0
+951,2024-10-01,106,Customer_137,Valencia,Chair,Home,1,346,0.1,Card,22.0,,333.40000000000003
+952,2024-07-21,130,,Zaragoza,Mechanical Keyboard,Gaming,2,582,0.05,PayPal,20.0,2.0,1125.8
+953,2024-10-01,180,Customer_123,Barcelona,Jacket,Clothing,5,697,0.15,Cash,23.0,3.0,2985.25
+954,2024-08-22,158,Customer_164,Valencia,Jacket,Clothing,1,571,0.0,Cash,14.0,5.0,585.0
+955,2024-01-21,120,Customer_52,Barcelona,Laptop,Electronics,2,973,0.2,Bank Transfer,14.0,1.0,1570.8000000000002
+956,2024-03-08,127,Customer_181,Seville,Glasses,Accessories,5,634,0.15,Bank Transfer,12.0,5.0,2706.5
+957,2024-07-02,122,Customer_18,,Pen,Education,1,629,0.1,Bank Transfer,12.0,2.0,578.1
+958,2024-10-19,128,Customer_89,Madrid,Notebook,Education,3,501,0.0,PayPal,5.0,3.0,1508.0
+959,2024-08-06,260,Customer_150,Valencia,Book,Education,2,867,0.15,Bank Transfer,19.0,2.0,1492.8999999999999
+960,2024-10-08,140,Customer_122,Valencia,Book,Education,4,286,0.2,Cash,13.0,5.0,928.2
+961,2024-08-31,160,Customer_147,Zaragoza,Jacket,Clothing,5,768,0.15,Card,5.0,1.0,3269.0
+962,2024-05-23,196,Customer_77,Zaragoza,Controller,Gaming,1,962,0.1,,16.0,4.0,881.8000000000001
+963,2024-11-20,297,Customer_159,,Glasses,Accessories,3,879,0.0,Card,3.0,5.0,2640.0
+964,2024-02-10,176,,Valencia,Gaming Chair,Gaming,5,573,0.05,Cash,26.0,2.0,2747.75
+965,2024-08-12,168,Customer_120,Valencia,Backpack,Accessories,1,421,0.1,Card,25.0,5.0,403.90000000000003
+966,2024-09-19,196,Customer_197,Madrid,Glasses,Accessories,5,710,0.15,PayPal,20.0,5.0,3037.5
+967,2024-04-30,296,,Barcelona,Pen,Education,4,141,0.05,Cash,7.0,1.0,542.8
+968,2024-07-18,119,Customer_16,Bilbao,Sofa,Home,4,48,0.05,Card,3.0,1.0,185.39999999999998
+969,2024-11-24,230,Customer_115,Barcelona,Lamp,Home,4,51,0.15,Card,3.0,2.0,176.4
+970,2024-08-29,251,Customer_141,Barcelona,Coffee Maker,Home,2,855,0.2,Bank Transfer,5.0,2.0,1373.0
+971,2024-06-15,227,Customer_72,Barcelona,Calculator,Education,1,824,0.1,Card,3.0,5.0,744.6
+972,2024-08-20,169,Customer_17,Seville,Laptop,Electronics,1,267,0.1,Card,16.0,4.0,256.3
+973,2024-08-15,291,Customer_8,Madrid,Mechanical Keyboard,Gaming,4,396,0.1,Bank Transfer,20.0,2.0,1445.6000000000001
+974,2024-04-19,198,Customer_37,Malaga,Book,Education,1,420,0.2,Card,6.0,2.0,342.0
+975,2024-12-07,118,Customer_116,Seville,Pen,Education,3,353,0.0,,8.0,4.0,1067.0
+976,2024-05-04,270,Customer_80,Valencia,Gaming Chair,Gaming,2,601,0.15,PayPal,29.0,4.0,1050.6999999999998
+977,2024-10-09,116,Customer_172,Madrid,Camera,Electronics,3,670,0.0,Card,11.0,1.0,2021.0
+978,2024-01-05,286,Customer_80,Barcelona,Chair,Home,3,42,0.0,Card,14.0,1.0,140.0
+979,2024-01-25,168,Customer_183,Valencia,Sofa,Home,3,447,0.2,Cash,10.0,3.0,1082.8
+980,2024-05-14,177,Customer_181,,Chair,Home,1,632,0.05,PayPal,27.0,,627.4
+981,2024-05-24,163,Customer_91,Madrid,Camera,Electronics,3,921,0.15,Card,18.0,4.0,2366.5499999999997
+982,2024-08-01,149,Customer_184,Seville,Pen,Education,1,780,0.1,,3.0,,705.0
+983,2024-01-17,155,Customer_46,Valencia,Smartphone,Electronics,2,38,0.1,Card,6.0,5.0,74.4
+984,2024-02-23,237,Customer_77,Madrid,Gaming Headset,Gaming,2,246,0.2,Cash,25.0,3.0,418.6
+985,2024-09-14,219,Customer_178,Bilbao,Book,Education,1,736,0.15,Bank Transfer,19.0,1.0,644.6
+986,2024-09-24,103,Customer_117,Bilbao,Gaming Headset,Gaming,5,657,,Bank Transfer,3.0,1.0,
+987,2024-01-30,172,Customer_6,Madrid,Book,Education,3,263,0.2,Bank Transfer,7.0,1.0,638.2
+988,2024-03-17,131,Customer_47,Zaragoza,Notebook,Education,2,921,0.2,PayPal,17.0,5.0,1490.6000000000001
+989,2024-09-17,176,Customer_1,Malaga,T-Shirt,Clothing,4,163,,PayPal,3.0,5.0,
+990,2024-11-26,270,Customer_60,Zaragoza,Pants,Clothing,4,172,0.1,PayPal,9.0,2.0,628.2
+991,2024-10-18,142,Customer_143,Madrid,Monitor,Electronics,2,741,0.0,Card,21.0,3.0,1503.0
+992,2024-03-17,260,Customer_5,Bilbao,Pants,Clothing,5,99,0.15,Cash,3.0,4.0,423.75
+993,2024-02-22,176,Customer_60,Zaragoza,Sneakers,Clothing,4,348,0.15,Cash,21.0,1.0,1204.2
+994,2024-07-07,176,Customer_179,Barcelona,Chair,Home,3,79,0.05,PayPal,4.0,5.0,229.14999999999998
+995,2024-04-16,287,Customer_8,Zaragoza,Jacket,Clothing,5,459,0.1,PayPal,19.0,3.0,2084.5
+996,2024-02-28,246,Customer_28,Zaragoza,Jacket,Clothing,2,907,0.2,PayPal,23.0,2.0,1474.2
+997,2024-10-07,215,Customer_189,Barcelona,Watch,Accessories,2,232,0.1,Cash,20.0,1.0,437.6
+998,2024-09-11,137,Customer_161,Barcelona,Headphones,Electronics,1,597,0.0,Card,6.0,1.0,603.0
+999,2024-04-25,179,Customer_15,Bilbao,Controller,Gaming,1,454,0.05,Bank Transfer,8.0,2.0,439.29999999999995
+1000,2024-09-25,146,Customer_87,Zaragoza,Sneakers,Clothing,5,578,0.0,Cash,20.0,3.0,2910.0
